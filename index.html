@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -13,926 +13,640 @@
 
       gtag('config', 'G-ZVG3WZK5H9');
     </script>
-    <meta name="description" content="Portfolio of Vivek Kumar, a Product Designer specializing in AI, UX/UI, and Design Systems.">
+    <meta name="description" content="Vivek Kumar is a product designer with 10+ years of experience designing complex platforms, enterprise SaaS and AI-native products, from strategy and design systems to production-ready front ends.">
     <meta property="og:title" content="Vivek Kumar | Product Designer">
-    <meta property="og:description" content="Designing intuitive, user-centered digital experiences.">
+    <meta property="og:description" content="Product designer. 10+ years designing complex platforms, enterprise SaaS and AI products, and building them.">
     <meta property="og:type" content="website">
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><circle cx=%2250%22 cy=%2250%22 r=%2250%22 fill=%22black%22/></svg>">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <meta property="og:image" content="assets/web/sapience.webp">
+    <meta name="theme-color" content="#FBFBFA">
+    <link rel="icon" href="assets/brand/favicon.ico" sizes="48x48">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/brand/favicon-32.png">
+    <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png"><circle cx=%2250%22 cy=%2250%22 r=%2250%22 fill=%22black%22/></svg>">
+    <script>document.documentElement.classList.add('js');</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body class="antialiased">
-    <!-- Loading Screen -->
-    <div id="loader">
-        <div class="spinner"></div>
-    </div>
+<body>
+    <a class="skip" href="#main">Skip to content</a>
 
     <!-- Navigation -->
-    <nav class="glass-nav fixed top-0 w-full z-50 h-12 flex items-center justify-center">
-        <div class="max-w-screen-lg w-full px-6 flex justify-between items-center text-[12px] font-medium tracking-tight opacity-90">
-            <div class="flex items-center space-x-6">
-                <a href="#" class="hover:opacity-60 transition-opacity">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="black" xmlns="http://www.w3.org/2000/svg">
-                        <circle cx="12" cy="12" r="12" />
-                    </svg>
-                </a>
-                <a href="#work" class="hidden md:block hover:opacity-60 transition-opacity">Work</a>
-                <a href="#services" class="hidden md:block hover:opacity-60 transition-opacity">Services</a>
-                <a href="#gallery" class="hidden md:block hover:opacity-60 transition-opacity">Gallery</a>
-                <a href="#ai-expertise" class="hidden md:block hover:opacity-60 transition-opacity">AI</a>
-                <a href="#certifications" class="hidden md:block hover:opacity-60 transition-opacity">Certifications</a>
-            </div>
-            <div class="flex items-center">
-                <a href="mailto:Vivek2601@hotmail.com" class="group relative flex items-center px-5 py-2 rounded-full bg-zinc-900 text-white transition-all duration-300 hover:shadow-lg hover:shadow-green-500/20 hover:-translate-y-0.5 active:translate-y-0">
-                    <span class="relative flex h-2 w-2 mr-2.5">
-                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
-                        <span class="relative inline-flex rounded-full h-2 w-2 bg-green-500"></span>
-                    </span>
-                    <span class="text-[11px] font-bold tracking-wide">Open to Projects</span>
-                </a>
-                <!-- Mobile Menu Button -->
-                <button id="mobile-menu-btn" class="md:hidden ml-4 p-2 text-zinc-800 hover:opacity-60" aria-label="Toggle mobile menu" aria-expanded="false">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
-                </button>
-            </div>
+    <header class="nav" id="nav">
+        <div class="nav__inner">
+            <a href="#top" class="nav__brand"><img class="nav__logo" src="assets/brand/logo-128.png" alt="" width="28" height="28"><span>Vivek Kumar</span></a>
+            <nav class="nav__links" aria-label="Primary">
+                <a href="#expertise">Expertise</a>
+                <a href="#work">Work</a>
+                <a href="#built">Built</a>
+                <a href="#story">Story</a>
+                <a href="#impact">Impact</a>
+                <a href="#about">About</a>
+            </nav>
+            <a href="#contact" class="nav__cta">Get in touch</a>
+            <button class="nav__menu" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+                <span></span><span></span>
+            </button>
         </div>
-        <!-- Mobile Menu Dropdown -->
-        <div id="mobile-menu" class="absolute top-12 left-0 w-full bg-white/95 backdrop-blur-xl border-b border-zinc-200 p-6 flex-col space-y-4 hidden md:hidden shadow-xl">
-            <a href="#work" class="block text-lg font-medium text-zinc-800" onclick="toggleMobileMenu()">Work</a>
-            <a href="#services" class="block text-lg font-medium text-zinc-800" onclick="toggleMobileMenu()">Services</a>
-            <a href="#gallery" class="block text-lg font-medium text-zinc-800" onclick="toggleMobileMenu()">Gallery</a>
-            <a href="#ai-expertise" class="block text-lg font-medium text-zinc-800" onclick="toggleMobileMenu()">AI</a>
-            <a href="#certifications" class="block text-lg font-medium text-zinc-800" onclick="toggleMobileMenu()">Certifications</a>
+        <div class="menu" id="menu" hidden>
+            <a href="#expertise">Expertise</a>
+            <a href="#work">Work</a>
+            <a href="#build">Build</a>
+            <a href="#built">Built</a>
+            <a href="#story">Story</a>
+            <a href="#products">Products</a>
+            <a href="#skills">Skills</a>
+            <a href="#certifications">Certifications</a>
+            <a href="#impact">Impact</a>
+            <a href="#engage">Work together</a>
+            <a href="#about">About</a>
+            <a href="#contact">Get in touch</a>
         </div>
-    </nav>
+    </header>
 
-    <!-- Hero Section -->
-    <section class="pt-48 pb-24 px-6 hero-gradient min-h-screen flex flex-col items-center justify-center text-center">
-        <h2 class="text-sm font-semibold tracking-widest uppercase mb-6 opacity-60 reveal" style="transition-delay: 100ms;">Product Designer</h2>
-        <h1 class="text-5xl md:text-7xl font-bold tracking-tight mb-8 text-gradient reveal max-w-4xl" style="transition-delay: 200ms;">
-            Hey, I’m Vivek Kumar.
-        </h1>
-        <p class="text-xl md:text-2xl font-normal max-w-3xl mb-12 opacity-60 reveal leading-relaxed" style="transition-delay: 300ms;">
-            I’m passionate about creating intuitive, user-centered digital experiences that solve real problems and drive business outcomes.
-        </p>
-        
-        <!-- AI Search Bar -->
-        <div class="w-full max-w-2xl mb-12 reveal" style="transition-delay: 400ms;">
-            <div class="relative group">
-                <div class="absolute -inset-0.5 bg-gradient-to-r from-purple-600 to-blue-600 rounded-full blur opacity-20 group-hover:opacity-40 transition duration-1000 group-hover:duration-200"></div>
-                <div class="relative bg-white rounded-full leading-none flex items-top justify-start space-x-6 shadow-xl ring-1 ring-gray-900/5">
-                    <div class="flex-1">
-                        <form id="ai-search-form" class="relative flex items-center p-2">
-                            <div class="absolute inset-y-0 left-0 flex items-center pl-6 pointer-events-none">
-                                <svg class="w-6 h-6 animate-spin text-black" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
-                                    <circle cx="12" cy="2.5" r="2.5" opacity="0.2"/>
-                                    <circle cx="18.7" cy="5.3" r="2.5" opacity="0.3"/>
-                                    <circle cx="21.5" cy="12" r="2.5" opacity="0.4"/>
-                                    <circle cx="18.7" cy="18.7" r="2.5" opacity="0.5"/>
-                                    <circle cx="12" cy="21.5" r="2.5" opacity="0.6"/>
-                                    <circle cx="5.3" cy="18.7" r="2.5" opacity="0.7"/>
-                                    <circle cx="2.5" cy="12" r="2.5" opacity="0.8"/>
-                                    <circle cx="5.3" cy="5.3" r="2.5" opacity="0.9"/>
-                                </svg>
-                            </div>
-                            <input type="text" id="ai-search-input" placeholder="Ask the AI assistant about Vivek's skills, projects, or contact info..." class="w-full p-4 pl-16 text-gray-800 placeholder-gray-400 bg-transparent border-none focus:ring-0 focus:outline-none text-lg font-normal" autocomplete="off">
-                            <button type="submit" class="p-3 rounded-full bg-zinc-900 text-white hover:bg-zinc-700 transition-colors shadow-lg">
-                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14M12 5l7 7-7 7"></path></svg>
-                            </button>
-                        </form>
+    <main id="main">
+        <!-- Hero -->
+        <section class="hero" id="top">
+            <div class="wrap">
+                <p class="hero__intro">Product designer, 10+ years</p>
+                <h1 class="hero__title">I design and build products people <span class="rotator" aria-hidden="true"><span class="rotator__word is-on">understand.</span><span class="rotator__word">trust.</span><span class="rotator__word">love.</span><span class="rotator__word">return to.</span><span class="rotator__word">pay for.</span></span><span class="sr-only">understand.</span></h1>
+                <div class="hero__foot">
+                    <p class="lead">I lead design for complex platforms like marketplaces, enterprise SaaS, fintech and AI products, from strategy to shipped code, with AI as my build partner.</p>
+                    <div class="hero__actions">
+                        <a href="#work" class="btn btn--solid">See selected work</a>
+                        <a href="mailto:vivek2601@hotmail.com" class="btn btn--ghost">Email me</a>
                     </div>
                 </div>
             </div>
-            <!-- AI Response Area -->
-            <div id="ai-response" class="hidden mt-4 mx-2 p-6 bg-white/90 backdrop-blur-xl rounded-2xl border border-zinc-200 text-left shadow-2xl ring-1 ring-black/5 relative overflow-hidden">
-                <div class="absolute top-0 right-0 w-32 h-32 bg-black/5 blur-[50px] rounded-full pointer-events-none"></div>
-                <div class="flex items-start space-x-4 relative z-10">
-                    <div class="flex-shrink-0 w-10 h-10 flex items-center justify-center">
-                        <svg class="w-8 h-8 animate-spin text-black" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
-                            <circle cx="12" cy="2.5" r="2.5" opacity="0.2"/>
-                            <circle cx="18.7" cy="5.3" r="2.5" opacity="0.3"/>
-                            <circle cx="21.5" cy="12" r="2.5" opacity="0.4"/>
-                            <circle cx="18.7" cy="18.7" r="2.5" opacity="0.5"/>
-                            <circle cx="12" cy="21.5" r="2.5" opacity="0.6"/>
-                            <circle cx="5.3" cy="18.7" r="2.5" opacity="0.7"/>
-                            <circle cx="2.5" cy="12" r="2.5" opacity="0.8"/>
-                            <circle cx="5.3" cy="5.3" r="2.5" opacity="0.9"/>
-                        </svg>
-                    </div>
-                    <div class="flex-1">
-                        <p class="text-sm font-bold text-black mb-1 uppercase tracking-wider">AI Assistant</p>
-                        <p class="text-black leading-relaxed text-lg" id="ai-response-text"></p>
-                    </div>
-                    <button onclick="document.getElementById('ai-response').classList.add('hidden')" class="text-gray-400 hover:text-gray-600">
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+        </section>
+
+        <!-- Showreel: expands to full bleed as you scroll -->
+        <section class="reel" aria-label="Showreel">
+            <div class="reel__sticky">
+                <div class="reel__frame">
+                    <video id="reel-video" src="assets/Showreel 2024.webm" muted loop playsinline preload="metadata" aria-label="Showreel of product design work"></video>
+                    <button class="reel__toggle" id="reel-toggle" aria-label="Pause showreel">
+                        <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
+                        <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z"/></svg>
                     </button>
                 </div>
             </div>
-        </div>
+        </section>
 
-        <div class="flex flex-col md:flex-row space-y-4 md:space-y-0 md:space-x-8 items-center reveal" style="transition-delay: 500ms;">
-            <a href="#work" class="btn-apple text-lg">View Case Studies</a>
-            <a href="mailto:Vivek2601@hotmail.com" class="text-blue-600 hover:underline flex items-center group text-lg">
-                Let's chat 
-                <svg class="w-4 h-4 ml-1 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
-            </a>
-        </div>
-        
-        <div class="mt-24 w-full max-w-5xl px-4 reveal" style="transition-delay: 600ms;">
-            <div class="rounded-[2.5rem] overflow-hidden shadow-2xl bg-zinc-100 aspect-[16/9] relative group border border-zinc-200">
-                <video 
-                    src="assets/Showreel 2024.webm" 
-                    autoplay 
-                    loop 
-                    muted 
-                    playsinline
-                    class="absolute inset-0 w-full h-full object-cover"
-                    style="border-radius: 2.5rem;"
-                ></video>
-            </div>
-        </div>
-    </section>
+        <!-- Philosophy -->
+        <section class="philosophy">
+            <div class="wrap">
+                <p class="statement" id="statement">Good design isn't decoration. It's clarity at the moment that matters: a parent choosing a tutor, an engineer forecasting cloud spend, a seventy-two-year-old logging their blood pressure. I design for that moment.</p>
 
-    <!-- AI Expertise Section -->
-    <section id="ai-expertise" class="py-32 px-6 bg-white overflow-hidden">
-        <div class="max-w-screen-xl mx-auto">
-            <div class="mb-20 reveal">
-                <span class="text-purple-600 font-bold text-xs tracking-widest uppercase mb-4 block">The Intelligent Era</span>
-                <h2 class="text-4xl md:text-6xl font-bold tracking-tight mb-8">AI Expertise.</h2>
-                <p class="text-xl opacity-60 leading-relaxed max-w-2xl">
-                    Bridging the gap between human intent and machine intelligence through transparency and thoughtful interaction patterns.
-                </p>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 reveal">
-                <!-- LLM Integration -->
-                <div class="apple-card bg-zinc-900 text-white rounded-[2.5rem] p-10 flex flex-col justify-between min-h-[400px] relative overflow-hidden">
-                    <div class="relative z-10">
-                        <div class="absolute top-0 right-0 w-48 h-48 bg-purple-500/20 blur-[100px]"></div>
-                        <h4 class="text-3xl font-bold mb-6">LLM Integration</h4>
-                        <p class="text-lg opacity-60 leading-relaxed mb-8">
-                            Designing the "Interface of Language." I focus on low-latency streaming animations, contextual multi-modal inputs, and graceful error handling for LLM hallucinations.
-                        </p>
-                    </div>
-                    <div class="flex space-x-2 text-[10px] font-bold tracking-widest uppercase opacity-40">
-                        <span>Streaming UI</span>
-                        <span>•</span>
-                        <span>NLP UX</span>
-                    </div>
-                </div>
-                <!-- Agentic Flows -->
-                <div class="apple-card bg-[#f5f5f7] rounded-[2.5rem] p-10 flex flex-col justify-between min-h-[400px]">
+                <div class="principles">
                     <div>
-                        <h4 class="text-3xl font-bold mb-6">Agentic Flows</h4>
-                        <p class="text-lg opacity-60 leading-relaxed mb-8 text-zinc-700">
-                            Designing autonomy with control. I create "Human-in-the-loop" systems where AI agents execute complex tasks while providing users with clear checkpoints and observability.
-                        </p>
+                        <h3>Clarity over completeness</h3>
+                        <p>Show what matters now, reveal the rest when it's needed. Progressive disclosure is how complex products stay calm.</p>
                     </div>
-                    <div class="flex space-x-2 text-[10px] font-bold tracking-widest uppercase opacity-30">
-                        <span>HITL Design</span>
-                        <span>•</span>
-                        <span>Automation</span>
-                    </div>
-                </div>
-                <!-- AI Trust Systems -->
-                <div class="apple-card bg-[#f5f5f7] rounded-[2.5rem] p-10 flex flex-col justify-between min-h-[400px]">
                     <div>
-                        <h4 class="text-3xl font-bold mb-6">AI Trust Systems</h4>
-                        <p class="text-lg opacity-60 leading-relaxed mb-8 text-zinc-700">
-                            Transparency by design. Implementing confidence scores, citation sources, and explainability (XAI) features that build long-term user trust in digital products.
-                        </p>
+                        <h3>Trust is a feature</h3>
+                        <p>People act on what they understand. Every AI suggestion explains itself, and every critical action can be undone.</p>
                     </div>
-                    <div class="flex space-x-2 text-[10px] font-bold tracking-widest uppercase opacity-30">
-                        <span>Safety UI</span>
-                        <span>•</span>
-                        <span>Explainability</span>
-                    </div>
-                </div>
-                <!-- Prompt Design -->
-                <div class="apple-card bg-zinc-100 rounded-[2.5rem] p-10 flex flex-col justify-between min-h-[400px] relative overflow-hidden">
-                    <div class="ai-shimmer absolute inset-0 opacity-10"></div>
                     <div>
-                        <h4 class="text-3xl font-bold mb-6">Prompt Design</h4>
-                        <p class="text-lg opacity-60 leading-relaxed mb-8 text-zinc-700">
-                            The dialogue between human and machine. I build intuitive prompt libraries, auto-suggestions, and contextual shortcuts that remove the "blank page" friction.
-                        </p>
-                    </div>
-                    <div class="flex space-x-2 text-[10px] font-bold tracking-widest uppercase opacity-30">
-                        <span>Prompt Ops</span>
-                        <span>•</span>
-                        <span>Context Design</span>
+                        <h3>Systems, not screens</h3>
+                        <p>Tokens, components and decision logs let a team ship consistent work long after the first release.</p>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Case Studies Section -->
-    <section id="work" class="py-32 px-6 bg-[#fafafa]">
-        <div class="max-w-screen-xl mx-auto">
-            <div class="mb-20 reveal">
-                <h2 class="text-4xl md:text-6xl font-bold tracking-tight mb-4">Case Studies.</h2>
-                <p class="text-xl opacity-50">Deep dives into my design process and problem-solving.</p>
+        <!-- Expertise -->
+        <section class="section expertise" id="expertise">
+            <div class="wrap">
+                <header class="section__head">
+                    <h2 class="h2">Built for complex platforms.</h2>
+                    <p class="lead">The products I do my best work on have many users, many roles and a lot riding on them. That's where experienced product design makes the biggest difference.</p>
+                </header>
+                <ol class="expertise__list">
+                    <li>
+                        <h3>Multi-sided platforms</h3>
+                        <p>Marketplaces, CRMs and admin tools where parents, tutors, operators and admins each need a different view, and the whole thing still has to feel like one product.</p>
+                        <p class="expertise__proof">Sapience: marketplace, three apps, CRM and design system</p>
+                    </li>
+                    <li>
+                        <h3>Enterprise SaaS and data</h3>
+                        <p>Dense dashboards, FinOps tooling and workflow software for power users, designed for speed, clarity and WCAG compliance at scale.</p>
+                        <p class="expertise__proof">+13% MRR from a multi-cloud budgeting feature</p>
+                    </li>
+                    <li>
+                        <h3>AI-native products</h3>
+                        <p>Copilots, conversational interfaces and agent workflows with human checkpoints, explainable suggestions and clear recovery when the model is wrong.</p>
+                        <p class="expertise__proof">AI-driven personalization up 30% at Sapience</p>
+                    </li>
+                    <li>
+                        <h3>Systems and design leadership</h3>
+                        <p>Design systems shared across Figma and code, teams of designers mentored, and the workshops that get product, engineering and leadership aligned.</p>
+                        <p class="expertise__proof">Led a team of four to five designers, with 98% design-to-code accuracy</p>
+                    </li>
+                </ol>
+                <p class="expertise__industries">Industries: EdTech, FinTech, HealthTech, e-commerce, enterprise B2B, telemedicine, mobile banking and AI.</p>
+            </div>
+        </section>
+
+        <!-- Selected Work -->
+        <section class="section work" id="work">
+            <div class="wrap">
+                <header class="section__head">
+                    <h2 class="h2">Selected work</h2>
+                    <p class="lead">Products I designed and built, each with its own case study: the problem, the thinking and what shipped.</p>
+                </header>
             </div>
 
-            <div class="space-y-24" id="case-studies-list">
-                <!-- Case Study: Sapience One (New) -->
-                <div class="reveal group">
-                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center lg:flex-row-reverse">
-                        <div class="lg:col-span-5 px-4 order-2 lg:order-1">
-                            <span class="text-indigo-600 font-bold text-xs tracking-widest uppercase mb-4 block">EdTech Platform • 2025</span>
-                            <h4 class="text-4xl font-bold mb-6 tracking-tight">Sapience One Ecosystem</h4>
-                            <p class="text-lg opacity-60 mb-8 leading-relaxed">
-                                A scalable, AI-enabled education marketplace connecting parents, tutors, and admins. Led end-to-end design for Marketplace, Apps, CRM, and Design System.
-                            </p>
-                            <div class="grid grid-cols-2 gap-8 mb-10">
-                                <div>
-                                    <h6 class="text-[10px] font-bold uppercase opacity-40 mb-1">Role</h6>
-                                    <p class="text-sm font-medium">Lead Product Designer</p>
-                                </div>
-                                <div>
-                                    <h6 class="text-[10px] font-bold uppercase opacity-40 mb-1">Impact</h6>
-                                    <p class="text-sm font-medium">+35% Engagement</p>
-                                </div>
-                            </div>
-                            <a href="case-study-sapience.html" class="btn-apple">Read Case Study</a>
-                        </div>
-                        <div class="lg:col-span-7 apple-card bg-zinc-50 rounded-[2.5rem] overflow-hidden aspect-[16/10] relative shadow-xl order-1 lg:order-2">
-                            <img src="assets/Case_Studies/Sapience Case/1213.jpg" alt="Sapience One Visual" style="object-fit:cover;object-position:left top;width:100%;height:100%;background:#f5f5f7;" onerror="this.onerror=null;this.src='assets/placeholder-thumb.svg';">
-                        </div>
+            <article class="case wrap">
+                <figure class="case__media case__media--top" data-reveal><img src="assets/web/cases/graviiity-dashboard.webp" alt="Graviiity dashboard with account health score and agent actions center" width="2000" height="1250" loading="lazy" decoding="async"></figure>
+                <div class="case__text">
+                    <div class="case__head">
+                        <h3 class="h3">Graviiity</h3>
+                        <p class="case__meta">AI growth platform for app publishers, 2026. Product designer, design and front end.</p>
+                    </div>
+                    <dl class="case__story">
+                        <div><dt>Problem</dt><dd>Growing an app on the App Store means juggling Apple Search Ads bids, keywords and store listings, work that usually takes a specialist team.</dd></div>
+                        <div><dt>Thinking</dt><dd>Treat AI agents like teammates. Each has a clear job, shows what it did and why, and asks before making big changes.</dd></div>
+                        <div><dt>Solution</dt><dd>A command center with an account health score, an agent actions center, campaign and keyword tools, an App Store listing editor, and onboarding that delivers a health report before signup.</dd></div>
+                        <div class="case__impact"><dt>Scale</dt><dd><strong>45+</strong> product screens</dd></div>
+                    </dl>
+                    <div class="case__links">
+                        <a href="case-study-graviiity.html" class="link">Read the case study</a>
+                        <a href="https://graviiity.io" class="link" target="_blank" rel="noopener">Visit graviiity.io</a>
                     </div>
                 </div>
+            </article>
 
-                <!-- Case Study 4 (most recent) -->
-                <div class="reveal group">
-                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-                        <div class="lg:col-span-7 apple-card bg-zinc-200 rounded-[2.5rem] overflow-hidden aspect-[16/10] relative shadow-sm">
-                            <img src="assets/Case Study Sliders  Image Containers/case study 4.webp" alt="Budget Management Visual" style="object-fit:cover;width:100%;height:100%;background:#f5f5f7;" onerror="this.onerror=null;this.src='assets/placeholder-thumb.svg';">
-                        </div>
-                        <div class="lg:col-span-5 px-4">
-                            <span class="text-green-600 font-bold text-xs tracking-widest uppercase mb-4 block">Cloud Budget • 2023</span>
-                            <h4 class="text-4xl font-bold mb-6 tracking-tight">Budget Management UX</h4>
-                            <p class="text-lg opacity-60 mb-8 leading-relaxed">
-                                Designing a seamless budget management experience for organizations using multiple cloud providers. Focused on tracking, allocating, and controlling cloud spend across platforms.
-                            </p>
-                            <div class="grid grid-cols-2 gap-8 mb-10">
-                                <div>
-                                    <h6 class="text-[10px] font-bold uppercase opacity-40 mb-1">Role</h6>
-                                    <p class="text-sm font-medium">UX Designer</p>
-                                </div>
-                                <div>
-                                    <h6 class="text-[10px] font-bold uppercase opacity-40 mb-1">Impact</h6>
-                                    <p class="text-sm font-medium">+13% MRR</p>
-                                </div>
-                            </div>
-                            <a href="case-study-4.html" class="btn-apple">Read Case Study</a>
-                        </div>
+            <article class="case wrap">
+                <figure class="case__media case__media--top" data-reveal><img src="assets/web/cases/console-agents.webp" alt="Graviiity Console AI agent control tower" width="2000" height="1250" loading="lazy" decoding="async"></figure>
+                <div class="case__text">
+                    <div class="case__head">
+                        <h3 class="h3">Graviiity Console</h3>
+                        <p class="case__meta">Admin dashboard for the Graviiity team, 2026. Product designer, design and front end.</p>
+                    </div>
+                    <dl class="case__story">
+                        <div><dt>Problem</dt><dd>A platform that runs AI agents on customers' ad budgets needs people watching it, across users, campaigns, money and support.</dd></div>
+                        <div><dt>Thinking</dt><dd>Put what needs action first, keep dense data scannable, and make risky actions deliberate.</dd></div>
+                        <div><dt>Solution</dt><dd>A control room with 27 sections in 6 groups, including an AI agent control tower, an agent action log, campaign oversight, growth plans, finance and billing, keyword intelligence and a creatives console.</dd></div>
+                        <div class="case__impact"><dt>Scale</dt><dd><strong>27</strong> sections in one console</dd></div>
+                    </dl>
+                    <div class="case__links">
+                        <a href="case-study-graviiity-console.html" class="link">Read the case study</a>
                     </div>
                 </div>
-                <!-- Case Study 3 -->
-                <div class="reveal group">
-                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center lg:flex-row-reverse">
-                        <div class="lg:col-span-5 px-4 order-2 lg:order-1">
-                            <span class="text-indigo-600 font-bold text-xs tracking-widest uppercase mb-4 block">SaaS Website • 2023</span>
-                            <h4 class="text-4xl font-bold mb-6 tracking-tight">SaaS Website Redesign</h4>
-                            <p class="text-lg opacity-60 mb-8 leading-relaxed">
-                                A complete redesign of a SaaS platform website to improve user engagement, modernize the brand, and drive conversions in a competitive B2B market.
-                            </p>
-                            <div class="grid grid-cols-2 gap-8 mb-10">
-                                <div>
-                                    <h6 class="text-[10px] font-bold uppercase opacity-40 mb-1">Role</h6>
-                                    <p class="text-sm font-medium">UI/UX Designer</p>
-                                </div>
-                                <div>
-                                    <h6 class="text-[10px] font-bold uppercase opacity-40 mb-1">Impact</h6>
-                                    <p class="text-sm font-medium">Improved Conversion</p>
-                                </div>
-                            </div>
-                            <a href="case-study-3.html" class="btn-apple">Read Case Study</a>
-                        </div>
-                        <div class="lg:col-span-7 apple-card bg-zinc-900 rounded-[2.5rem] overflow-hidden aspect-[16/10] relative shadow-xl order-1 lg:order-2">
-                            <img src="assets/Case Study Sliders  Image Containers/case 3.webp" alt="SaaS Website Visual" style="object-fit:cover;width:100%;height:100%;background:#f5f5f7;" onerror="this.onerror=null;this.src='assets/placeholder-thumb.svg';">
-                        </div>
+            </article>
+
+            <article class="case wrap">
+<figure class="case__media" data-reveal><img src="assets/web/cases/fh-thumb.webp" alt="FriendshipHub creator profile, home feed and voice call designs on three phones" width="2000" height="1250" loading="lazy" decoding="async"></figure>
+                <div class="case__text">
+                    <div class="case__head">
+                        <h3 class="h3">FriendshipHub</h3>
+                        <p class="case__meta">Social calling app for iOS and Android, 2026. Product designer, design and front end.</p>
+                    </div>
+                    <dl class="case__story">
+                        <div><dt>Problem</dt><dd>People want real conversations with verified people, and creators need a fair, safe way to earn from them.</dd></div>
+                        <div><dt>Thinking</dt><dd>Trust comes first: verified creators, encrypted calls, clear coin pricing, and recharging that never interrupts a call.</dd></div>
+                        <div><dt>Solution</dt><dd>A discovery feed, voice and video calls, chat, gifts, live streams, a wallet and rewards, plus a creator side for onboarding and earnings.</dd></div>
+                        <div class="case__impact"><dt>Scale</dt><dd><strong>60+</strong> app screens, live on iOS and Android</dd></div>
+                    </dl>
+                    <div class="case__links">
+                        <a href="case-study-friendshiphub.html" class="link">Read the case study</a>
+                        <a href="https://www.friendshiphub.live/" class="link" target="_blank" rel="noopener">Visit friendshiphub.live</a>
                     </div>
                 </div>
-                <!-- Hidden Case Study 2 (load more) -->
-                <div id="case-study-2-block" style="display:none;" class="space-y-24">
-                    <!-- Existing Hidden Case Study (Food Delivery) -->
-                    <div class="reveal group">
-                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-                        <div class="lg:col-span-7 apple-card bg-zinc-200 rounded-[2.5rem] overflow-hidden aspect-[16/10] relative shadow-sm">
-                            <img src="assets/Case Study Sliders  Image Containers/case 2.webp" alt="Food Delivery Visual" style="object-fit:cover;width:100%;height:100%;background:#f5f5f7;" onerror="this.onerror=null;this.src='assets/placeholder-thumb.svg';">
-                        </div>
-                        <div class="lg:col-span-5 px-4">
-                            <span class="text-blue-600 font-bold text-xs tracking-widest uppercase mb-4 block">Food Delivery • 2023</span>
-                            <h4 class="text-4xl font-bold mb-6 tracking-tight">Better Checkout Experience</h4>
-                            <p class="text-lg opacity-60 mb-8 leading-relaxed">
-                                A focused redesign of the checkout process to reduce cart abandonment and improve conversion rates for a food delivery platform.
-                            </p>
-                            <div class="grid grid-cols-2 gap-8 mb-10">
-                                <div>
-                                    <h6 class="text-[10px] font-bold uppercase opacity-40 mb-1">Role</h6>
-                                    <p class="text-sm font-medium">Product Designer</p>
-                                </div>
-                                <div>
-                                    <h6 class="text-[10px] font-bold uppercase opacity-40 mb-1">Impact</h6>
-                                    <p class="text-sm font-medium">+40% User Retention</p>
-                                </div>
-                            </div>
-                            <a href="case-study-2.html" class="btn-apple">Read Case Study</a>
-                        </div>
-                    </div>
-                    </div>
+            </article>
 
-                    <!-- New Case Study: Design System -->
-                    <div class="reveal group">
-                        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center lg:flex-row-reverse">
-                            <div class="lg:col-span-5 px-4 order-2 lg:order-1">
-                                <span class="text-purple-600 font-bold text-xs tracking-widest uppercase mb-4 block">Design System • 2024</span>
-                                <h4 class="text-4xl font-bold mb-6 tracking-tight">Nexus Design System</h4>
-                                <p class="text-lg opacity-60 mb-8 leading-relaxed">
-                                    Building a scalable design language and component library to unify 5 enterprise products. Focused on governance, token architecture, and developer velocity.
-                                </p>
-                                <div class="grid grid-cols-2 gap-8 mb-10">
-                                    <div>
-                                        <h6 class="text-[10px] font-bold uppercase opacity-40 mb-1">Role</h6>
-                                        <p class="text-sm font-medium">Lead Designer</p>
-                                    </div>
-                                    <div>
-                                        <h6 class="text-[10px] font-bold uppercase opacity-40 mb-1">Impact</h6>
-                                        <p class="text-sm font-medium">40% Faster Dev</p>
-                                    </div>
-                                </div>
-                                <a href="case-study-design-system.html" class="btn-apple">Read Case Study</a>
-                            </div>
-                            <div class="lg:col-span-7 apple-card bg-zinc-100 rounded-[2.5rem] overflow-hidden aspect-[16/10] relative shadow-xl order-1 lg:order-2">
-                                <img src="assets/Design Systems/Design Library/1 (7).webp" alt="Design System Visual" style="object-fit:cover;width:100%;height:100%;background:#f5f5f7;" onerror="this.onerror=null;this.src='assets/placeholder-thumb.svg';" loading="lazy">
-                            </div>
-                        </div>
+            <article class="case wrap">
+                <figure class="case__media" data-reveal><img src="assets/web/cases/fhsite-hero.webp" alt="FriendshipHub website hero: Real connections, made real, with a phone showing a verified creator profile" width="2000" height="1250" loading="lazy" decoding="async"></figure>
+                <div class="case__text">
+                    <div class="case__head">
+                        <h3 class="h3">FriendshipHub website</h3>
+                        <p class="case__meta">Marketing website for the calling app, 2026. Product designer, design and front end.</p>
                     </div>
-
-                    <!-- New Case Study: SaaS Tool -->
-                    <div class="reveal group">
-                        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-                            <div class="lg:col-span-7 apple-card bg-zinc-900 rounded-[2.5rem] overflow-hidden aspect-[16/10] relative shadow-sm">
-                                <img src="assets/Design Systems/Dashboard/preview.jpg" alt="SaaS Tool Visual" style="object-fit:cover;width:100%;height:100%;background:#f5f5f7;" onerror="this.onerror=null;this.src='assets/placeholder-thumb.svg';" loading="lazy">
-                            </div>
-                            <div class="lg:col-span-5 px-4">
-                                <span class="text-orange-500 font-bold text-xs tracking-widest uppercase mb-4 block">SaaS Product • 2023</span>
-                                <h4 class="text-4xl font-bold mb-6 tracking-tight">TaskFlow SaaS Platform</h4>
-                                <p class="text-lg opacity-60 mb-8 leading-relaxed">
-                                    Redesigning a complex B2B project management tool. Streamlined workflows, improved data visualization, and reduced time-on-task for power users.
-                                </p>
-                                <div class="grid grid-cols-2 gap-8 mb-10">
-                                    <div>
-                                        <h6 class="text-[10px] font-bold uppercase opacity-40 mb-1">Role</h6>
-                                        <p class="text-sm font-medium">Product Designer</p>
-                                    </div>
-                                    <div>
-                                        <h6 class="text-[10px] font-bold uppercase opacity-40 mb-1">Impact</h6>
-                                        <p class="text-sm font-medium">+25% DAU</p>
-                                    </div>
-                                </div>
-                                <a href="case-study-saas-tool.html" class="btn-apple">Read Case Study</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- New Case Study: Health Tech -->
-                    <div class="reveal group">
-                        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center lg:flex-row-reverse">
-                            <div class="lg:col-span-5 px-4 order-2 lg:order-1">
-                                <span class="text-teal-600 font-bold text-xs tracking-widest uppercase mb-4 block">Health Tech • 2023</span>
-                                <h4 class="text-4xl font-bold mb-6 tracking-tight">VitalMonitor App</h4>
-                                <p class="text-lg opacity-60 mb-8 leading-relaxed">
-                                    A mobile app for remote patient monitoring. Designed with a strict focus on WCAG AAA accessibility standards for elderly users.
-                                </p>
-                                <div class="grid grid-cols-2 gap-8 mb-10">
-                                    <div>
-                                        <h6 class="text-[10px] font-bold uppercase opacity-40 mb-1">Role</h6>
-                                        <p class="text-sm font-medium">Senior Designer</p>
-                                    </div>
-                                    <div>
-                                        <h6 class="text-[10px] font-bold uppercase opacity-40 mb-1">Impact</h6>
-                                        <p class="text-sm font-medium">4.8 App Rating</p>
-                                    </div>
-                                </div>
-                                <a href="case-study-health.html" class="btn-apple">Read Case Study</a>
-                            </div>
-                            <div class="lg:col-span-7 apple-card bg-zinc-50 rounded-[2.5rem] overflow-hidden aspect-[16/10] relative shadow-xl order-1 lg:order-2">
-                                <img src="assets/Design Systems/WatchOS/preview.jpg" alt="Health App Visual" style="object-fit:cover;width:100%;height:100%;background:#f5f5f7;" onerror="this.onerror=null;this.src='assets/placeholder-thumb.svg';" loading="lazy">
-                            </div>
-                        </div>
+                    <dl class="case__story">
+                        <div><dt>Problem</dt><dd>An app that connects strangers by video has to prove the people are real and the app is safe before anyone gives it a phone number.</dd></div>
+                        <div><dt>Thinking</dt><dd>Show the real product from the first second, say the safety features plainly, split listeners from creators, and let people read in their own language.</dd></div>
+                        <div><dt>Solution</dt><dd>A dark glass design system, a feature list that drives a live phone mockup, a searchable language selector and 19 safety, legal and creator pages.</dd></div>
+                        <div class="case__impact"><dt>Scope</dt><dd><strong>20</strong> languages, <strong>19</strong> supporting pages</dd></div>
+                    </dl>
+                    <div class="case__links">
+                        <a href="case-study-friendshiphub-website.html" class="link">Read the case study</a>
+                        <a href="https://www.friendshiphub.live/" class="link" target="_blank" rel="noopener">Visit friendshiphub.live</a>
                     </div>
                 </div>
-                <div class="flex justify-center mt-12">
-                    <button id="view-more-cs" class="btn-apple" onclick="document.getElementById('case-study-2-block').style.display='block'; this.style.display='none';">View More</button>
+            </article>
+
+            <article class="case wrap">
+                <figure class="case__media" data-reveal><img src="assets/web/cases/fhadmin-overview.webp" alt="FriendshipHub Super Admin platform overview with KPI cards and sparklines" width="2000" height="1250" loading="lazy" decoding="async"></figure>
+                <div class="case__text">
+                    <div class="case__head">
+                        <h3 class="h3">FriendshipHub Super Admin</h3>
+                        <p class="case__meta">Operations dashboard for FriendshipHub, 2026. Product designer, design and front end.</p>
+                    </div>
+                    <dl class="case__story">
+                        <div><dt>Problem</dt><dd>A live app with calls, payments and creators creates constant decisions: verify this creator, review this report, reconcile this payout.</dd></div>
+                        <div><dt>Thinking</dt><dd>Lead with the numbers that need attention, group screens by the job to be done, and make risky actions deliberate.</dd></div>
+                        <div><dt>Solution</dt><dd>KPIs and live activity, trust and safety tools, call monitoring, and the full money side: payments, tax, reconciliation and the coin economy.</dd></div>
+                        <div class="case__impact"><dt>Scale</dt><dd><strong>87</strong> pages across 9 sections</dd></div>
+                    </dl>
+                    <div class="case__links">
+                        <a href="case-study-friendshiphub-admin.html" class="link">Read the case study</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="case wrap">
+                <figure class="case__media" data-reveal><img src="assets/web/cases/kaaliber-hero.webp" alt="Kaaliber website hero: A machine that thinks like the best growth team" width="2000" height="1250" loading="lazy" decoding="async"></figure>
+                <div class="case__text">
+                    <div class="case__head">
+                        <h3 class="h3">Kaaliber</h3>
+                        <p class="case__meta">Company website for an autonomous growth engine, 2026. Product designer, design and front end.</p>
+                    </div>
+                    <dl class="case__story">
+                        <div><dt>Problem</dt><dd>A company with three products (Graviiity, Photonplus and Orbiiit) needed to explain one big idea to advertisers: growth without the ad-tech middle layer.</dd></div>
+                        <div><dt>Thinking</dt><dd>Lead with the idea, then let each product prove one part of it.</dd></div>
+                        <div><dt>Solution</dt><dd>A brand-led site that moves from the problem to the solution to the products, with FAQs and a careers page.</dd></div>
+                        <div class="case__impact"><dt>Built with</dt><dd>Next.js, Framer Motion, Swiper and Lottie</dd></div>
+                    </dl>
+                    <div class="case__links">
+                        <a href="case-study-kaaliber.html" class="link">Read the case study</a>
+                        <a href="https://www.kaaliber.com" class="link" target="_blank" rel="noopener">Visit kaaliber.com</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="case wrap">
+                <!-- Image slot: replace the div below with <img src="assets/web/....webp" alt="..." width="..." height="..."> -->
+                <figure class="case__media"><div class="case__shot" aria-hidden="true"><span>QuantumQuake</span></div></figure>
+                <div class="case__text">
+                    <div class="case__head">
+                        <h3 class="h3">QuantumQuake</h3>
+                        <p class="case__meta">Studio website for an AI consumer app company, 2026. Product designer, design and front end.</p>
+                    </div>
+                    <dl class="case__story">
+                        <div><dt>Problem</dt><dd>A young studio with several AI consumer apps needed one clear story for users, partners and future hires.</dd></div>
+                        <div><dt>Thinking</dt><dd>Say what the studio believes first, then show the products as proof.</dd></div>
+                        <div><dt>Solution</dt><dd>A focused page covering positioning, the app lineup (Friendship Hub, Astrohub and Dating Hub), the architecture behind its AI companions, and its principles.</dd></div>
+                        <div class="case__impact"><dt>Built with</dt><dd>Next.js, as a fast static site</dd></div>
+                    </dl>
+                    <div class="case__links">
+                        <a href="case-study-quantumquake.html" class="link">Read the case study</a>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <!-- Design and build -->
+        <section class="section build" id="build">
+            <div class="wrap">
+                <header class="section__head">
+                    <h2 class="h2">I design it.<br>Then I build it.</h2>
+                    <p class="lead">With tools like Claude, Cursor and v0, I turn designs into production-ready apps and front ends myself. It's much faster than a traditional handoff, and I don't cut corners on craft.</p>
+                </header>
+                <div class="pillars">
+                    <div>
+                        <h3>Design</h3>
+                        <p>Research, flows and design systems in Figma, grounded in what users need and what the business is measuring.</p>
+                    </div>
+                    <div>
+                        <h3>Build</h3>
+                        <p>Responsive, accessible front ends in React, Next.js and Tailwind, with Supabase or Firebase when a product needs a backend. Shipped as working apps, not just prototypes.</p>
+                    </div>
+                    <div>
+                        <h3>AI fluency</h3>
+                        <p>Deep, hands-on skill in prompting, agent workflows and context engineering, including MCP, so agents get the right tools and information to do real work.</p>
+                    </div>
+                </div>
+                <p class="build__note">Fewer handoffs, faster iterations, and what ships matches what was designed. The products below are proof, and so is this site: designed and coded with Claude Code.</p>
+            </div>
+        </section>
+
+        <!-- Built -->
+        <section class="section shipped" id="built">
+            <div class="wrap">
+                <header class="section__head">
+                    <h2 class="h2">More I've designed and built</h2>
+                    <p class="lead">Two more live products where I owned both the design and the front end, followed by case studies from earlier work.</p>
+                </header>
+                <ul class="shipped__list">
+                    <li class="shipped__item">
+                        <!-- Image slot: replace the div below with <img src="assets/web/built-....webp" alt="..."> -->
+                        <div class="shipped__shot" aria-hidden="true"><span>JyotishAI</span></div>
+                        <h3>JyotishAI</h3>
+                        <p class="shipped__desc">AI Vedic astrology platform with AI chat, paid consultations with astrologers, Kundli tools and a wallet.</p>
+                        <p class="shipped__scope">Three apps in one: about 60 screens across the user app, an astrologer creator studio and an admin console, with a design token pipeline shared with native.</p>
+                        <dl class="shipped__meta">
+                            <div><dt>Platforms</dt><dd>Web app, native iOS and Android, marketing site</dd></div>
+                            <div><dt>Built with</dt><dd>React, Tailwind, Kotlin Multiplatform, SwiftUI, Jetpack Compose</dd></div>
+                        </dl>
+                        <div class="shipped__links">
+                            <a href="case-study-jyotishai.html" class="link">Read the case study</a>
+                        </div>
+                    </li>
+                    <li class="shipped__item">
+                        <!-- Image slot: replace the div below with <img src="assets/web/built-....webp" alt="..."> -->
+                        <div class="shipped__shot" aria-hidden="true"><span>Project GrowthX</span></div>
+                        <h3>Project GrowthX</h3>
+                        <p class="shipped__desc">Agency website for a paid user acquisition service for mobile apps.</p>
+                        <p class="shipped__scope">A 3D particle hero, case studies, results and a consent-aware contact flow.</p>
+                        <dl class="shipped__meta">
+                            <div><dt>Platforms</dt><dd>Website</dd></div>
+                            <div><dt>Built with</dt><dd>Next.js, TypeScript, Tailwind, GSAP, three.js</dd></div>
+                        </dl>
+                        <div class="shipped__links">
+                            <a href="case-study-growthx.html" class="link">Read the case study</a>
+                            <a href="https://growthx.juuuno.group" class="link" target="_blank" rel="noopener">Visit growthx.juuuno.group</a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="wrap earlier" id="case-studies">
+                <h3 class="earlier__title">Case studies</h3>
+                <p class="lead">Process write-ups, starting with the education marketplace I led at The Sapience LLC.</p>
+            </div>
+
+            <article class="case wrap">
+                <figure class="case__media" data-reveal><img src="assets/web/sapience.webp" alt="Sapience One discovery marketplace with a guided-match tutor card" width="1970" height="1081" loading="lazy" decoding="async"></figure>
+                <div class="case__text">
+                    <div class="case__head">
+                        <h3 class="h3">Sapience One</h3>
+                        <p class="case__meta">AI-enabled education marketplace, 2025. Lead UI/UX designer.</p>
+                    </div>
+                    <dl class="case__story">
+                        <div><dt>Problem</dt><dd>Parents couldn't find or trust tutors, tutors faced complex onboarding, and admins ran operations by hand.</dd></div>
+                        <div><dt>Thinking</dt><dd>Three roles and three mental models, in one consistent system. AI should assist decisions, and always explain why it suggests something.</dd></div>
+                        <div><dt>Solution</dt><dd>A guided-match marketplace, a calendar-first learner app, role-based dashboards for tutors and admins, and a shared design system.</dd></div>
+                        <div class="case__impact"><dt>Impact</dt><dd><strong>+35%</strong> engagement</dd></div>
+                    </dl>
+                    <a href="case-study-sapience.html" class="link">Read the case study</a>
+                </div>
+            </article>
+
+            <div class="wrap">
+                <h3 class="more__title">More case studies</h3>
+                <ul class="more">
+                    <li><a href="case-study-4.html"><span class="more__name">Multi-cloud budgets</span><span class="more__desc">A FinOps feature for budgeting across many cloud providers</span><span class="more__num">+13% MRR</span></a></li>
+                    <li><a href="case-study-design-system.html"><span class="more__name">Nexus design system</span><span class="more__desc">One language for five enterprise products</span><span class="more__num">35% faster front end</span></a></li>
+                    <li><a href="case-study-saas-tool.html"><span class="more__name">TaskFlow</span><span class="more__desc">Cutting cognitive load in enterprise project management</span><span class="more__num">+25% daily users</span></a></li>
+                    <li><a href="case-study-health.html"><span class="more__name">VitalMonitor</span><span class="more__desc">Remote patient monitoring designed to WCAG AAA for older adults</span><span class="more__num">4.8 rating</span></a></li>
+                    <li><a href="case-study-2.html"><span class="more__name">Better checkout</span><span class="more__desc">Food delivery ordering in four taps, with live order tracking</span><span class="more__num">+40% retention</span></a></li>
+                    <li><a href="case-study-3.html"><span class="more__name">OpsLyft website</span><span class="more__desc">B2B SaaS website redesign around a clearer value proposition</span><span class="more__num">Higher conversion</span></a></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- My Story -->
+        <section class="section story" id="story">
+            <div class="wrap">
+                <h2 class="h2">Ten years, from first<br>wireframe to shipped code.</h2>
+
+                <ol class="timeline">
+                    <li class="chapter">
+                        <span class="chapter__year">2015</span>
+                        <div class="chapter__body">
+                            <h3>Where it started</h3>
+                            <p class="chapter__org">Early design work</p>
+                            <p>Learned the craft hands-on, designing interfaces for web and mobile and seeing how small decisions change what people actually do.</p>
+                        </div>
+                    </li>
+                    <li class="chapter">
+                        <span class="chapter__year">2018</span>
+                        <div class="chapter__body">
+                            <h3>UI/UX designer</h3>
+                            <p class="chapter__org">Mapppee Hub</p>
+                            <p>Designed mobile and web apps from first wireframe to final UI. Usability testing improved task completion by 50%, retention rose 30%, and better handoffs cut time to market by 25%.</p>
+                        </div>
+                    </li>
+                    <li class="chapter">
+                        <span class="chapter__year">2021</span>
+                        <div class="chapter__body">
+                            <h3>Senior UI/UX designer</h3>
+                            <p class="chapter__org">Design Diversity</p>
+                            <p>Led a team of four to five designers, ran 50+ research sessions and built design systems. Redesigned core products to lift engagement by 35%, with 98% design-to-code accuracy alongside engineering.</p>
+                        </div>
+                    </li>
+                    <li class="chapter">
+                        <span class="chapter__year">2025</span>
+                        <div class="chapter__body">
+                            <h3>Lead UI/UX designer</h3>
+                            <p class="chapter__org">The Sapience LLC</p>
+                            <p>Owned the Sapience product family: marketplace, tutor app, Sapience One, CRM and design system. Raised engagement 35% across platforms and CRM feature adoption 40%, and brought in AI-driven personalization.</p>
+                        </div>
+                    </li>
+                    <li class="chapter">
+                        <span class="chapter__year">2026</span>
+                        <div class="chapter__body">
+                            <h3>Product designer</h3>
+                            <p class="chapter__org">Quantum Quake, now</p>
+                            <p>Designing and building products end to end: FriendshipHub, Graviiity, JyotishAI and the websites for Kaaliber, QuantumQuake and Project GrowthX, using AI-assisted workflows and design systems shared across Figma and code.</p>
+                        </div>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- Product Experience -->
+        <section class="section products" id="products">
+            <div class="wrap">
+                <header class="section__head section__head--row">
+                    <div>
+                        <h2 class="h2">Products I've shaped</h2>
+                        <p class="lead">Apps, dashboards and platforms across education, finance, mobility and health. Select one to look inside.</p>
+                    </div>
+                    <div class="rail__controls">
+                        <button class="round" data-rail="prev" aria-label="Scroll products left"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+                        <button class="round" data-rail="next" aria-label="Scroll products right"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+                    </div>
+                </header>
+            </div>
+            <ul class="rail" id="rail"><!-- rendered by js/script.js --></ul>
+        </section>
+
+        <!-- Achievements -->
+        <section class="section impact" id="impact">
+            <div class="wrap">
+                <h2 class="h2">Impact, measured</h2>
+                <ul class="metrics">
+                    <li><span class="metric">10+</span><span class="metric__label">Years designing and shipping web and mobile products</span></li>
+                    <li><span class="metric">+35%</span><span class="metric__label">Engagement across Sapience platforms</span></li>
+                    <li><span class="metric">+40%</span><span class="metric__label">Feature adoption on the Sapience CRM dashboard</span></li>
+                    <li><span class="metric">98%</span><span class="metric__label">Design-to-code accuracy working with engineering</span></li>
+                    <li><span class="metric">+22%</span><span class="metric__label">Checkout conversion on an e-commerce platform</span></li>
+                    <li><span class="metric">+13%</span><span class="metric__label">Monthly recurring revenue from multi-cloud budgets</span></li>
+                    <li><span class="metric">+50%</span><span class="metric__label">Task completion after usability testing</span></li>
+                    <li><span class="metric">−30%</span><span class="metric__label">Development iterations, thanks to high-fidelity prototypes</span></li>
+                    <li><span class="metric">200+</span><span class="metric__label">Users interviewed and surveyed for research insights</span></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Engagement -->
+        <section class="section engage" id="engage">
+            <div class="wrap">
+                <header class="section__head">
+                    <h2 class="h2">Ways to work together</h2>
+                    <p class="lead">I'm looking for teams building ambitious products, where design shapes strategy, not just screens.</p>
+                </header>
+                <div class="engage__grid">
+                    <div>
+                        <h3>Full-time product design roles</h3>
+                        <p>Full-time product design leadership for a product or platform: owning the experience end to end, raising the bar for the team, and partnering closely with product and engineering leadership.</p>
+                    </div>
+                    <div>
+                        <h3>Zero to one</h3>
+                        <p>A new product or AI feature that needs to go from idea to a working, tested version fast. I design it and build the front end, so you see real software in weeks.</p>
+                    </div>
+                    <div>
+                        <h3>Systems and AI readiness</h3>
+                        <p>Design system audits, token architecture and AI experience reviews for teams scaling across multiple products and squads.</p>
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Services Section -->
-    <section id="services" class="py-32 px-6 bg-white">
-        <div class="max-w-screen-xl mx-auto">
-            <div class="mb-20 reveal">
-                <h2 class="text-4xl md:text-6xl font-bold tracking-tight mb-4">Services.</h2>
-                <p class="text-xl opacity-50">End-to-end design solutions tailored to business needs.</p>
+        <!-- Skills & Tools -->
+        <section class="section skills" id="skills">
+            <div class="wrap">
+                <h2 class="h2">How I work</h2>
+                <dl class="skillset">
+                    <div data-reveal style="--i:0"><dt><span class="skillset__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" pathLength="1"/><path d="m15.5 8.5-2 5-5 2 2-5z" pathLength="1"/></svg></span><span>Product thinking</span></dt><dd>UX research and discovery, usability testing, A/B testing, heatmaps, personas, behavioral design</dd></div>
+                    <div data-reveal style="--i:1"><dt><span class="skillset__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 10l2.5 8h9L19 10z" pathLength="1"/><circle cx="12" cy="11" r="1.6" pathLength="1"/><path d="M12 3v6.4M7 21h10" pathLength="1"/></svg></span><span>Craft</span></dt><dd>End-to-end product design, interaction and visual design, rapid prototyping, motion and micro-interactions</dd></div>
+                    <div data-reveal style="--i:2"><dt><span class="skillset__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 5-9 5-9-5z" pathLength="1"/><path d="m3 12.5 9 5 9-5" pathLength="1"/><path d="m3 16.5 9 5 9-5" pathLength="1"/></svg></span><span>Design systems</span></dt><dd>Token architecture, component libraries in Figma and React, documentation, design QA</dd></div>
+                    <div data-reveal style="--i:3"><dt><span class="skillset__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 3.5 12.8 9l5.7 1.9-5.7 1.9L11 18.5l-1.8-5.7-5.7-1.9L9.2 9z" pathLength="1"/><path d="M18.5 3v4M16.5 5h4M19 16.5v3M17.5 18h3" pathLength="1"/></svg></span><span>AI experience</span></dt><dd>Human and AI interaction, conversational and voice UX, AI copilots and assistants, personalization</dd></div>
+                    <div data-reveal style="--i:4"><dt><span class="skillset__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="6" height="6" rx="1.5" pathLength="1"/><rect x="15" y="15" width="6" height="6" rx="1.5" pathLength="1"/><rect x="15" y="3" width="6" height="6" rx="1.5" pathLength="1"/><path d="M9 6h6M18 9v6M6 9v6a3 3 0 0 0 3 3h6" pathLength="1"/></svg></span><span>AI engineering</span></dt><dd>Prompting, agent workflows, context engineering, MCP tool orchestration, automation pipelines</dd></div>
+                    <div data-reveal style="--i:5"><dt><span class="skillset__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16" pathLength="1"/></svg></span><span>Front end</span></dt><dd>HTML, CSS, JavaScript, React, Next.js, Tailwind CSS, Supabase, Firebase</dd></div>
+                    <div data-reveal style="--i:6"><dt><span class="skillset__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" pathLength="1"/><circle cx="12" cy="7.5" r="1.2" pathLength="1"/><path d="M7.5 10.5 12 11.5l4.5-1M12 11.5v3l-2.5 4M12 14.5l2.5 4" pathLength="1"/></svg></span><span>Accessibility</span></dt><dd>WCAG-compliant design, inclusive patterns, keyboard and screen reader support</dd></div>
+                    <div data-reveal style="--i:7"><dt><span class="skillset__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3.6 17.4a2 2 0 0 0 2.8 2.8l5.7-5.7a4 4 0 0 0 5.4-5.4l-2.4 2.4-2.6-.4-.4-2.6z" pathLength="1"/></svg></span><span>Tools</span></dt><dd>Figma, FigJam, Claude, Cursor, v0, GitHub Copilot, Bolt, n8n, Framer, Webflow, Maze, Dovetail, After Effects, Jitter</dd></div>
+                </dl>
             </div>
-            
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                <!-- Core Product Design (Spans 2 cols on large) -->
-                <div class="reveal apple-card bg-[#f5f5f7] p-10 rounded-[2.5rem] md:col-span-2 lg:col-span-2 flex flex-col justify-center">
-                    <h3 class="text-3xl font-bold mb-10 text-zinc-900 tracking-tight">Core Product Design</h3>
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-10">
-                        <!-- Strategy -->
-                        <div>
-                            <div class="w-10 h-10 rounded-full bg-white flex items-center justify-center mb-4 shadow-sm">
-                                <svg class="w-5 h-5 text-zinc-900" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
-                            </div>
-                            <h4 class="font-bold text-lg mb-3 text-zinc-900">Strategy & Discovery</h4>
-                            <ul class="space-y-2 text-sm opacity-60 font-medium leading-relaxed">
-                                <li>Product vision & roadmap</li>
-                                <li>Opportunity sizing</li>
-                                <li>User research & JTBD</li>
-                                <li>Design sprints</li>
-                            </ul>
-                        </div>
-                        <!-- UX -->
-                        <div>
-                            <div class="w-10 h-10 rounded-full bg-white flex items-center justify-center mb-4 shadow-sm">
-                                <svg class="w-5 h-5 text-zinc-900" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.384-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path></svg>
-                            </div>
-                            <h4 class="font-bold text-lg mb-3 text-zinc-900">UX Design</h4>
-                            <ul class="space-y-2 text-sm opacity-60 font-medium leading-relaxed">
-                                <li>User flows & IA</li>
-                                <li>Wireframing</li>
-                                <li>Usability testing</li>
-                                <li>Accessibility (WCAG)</li>
-                            </ul>
-                        </div>
-                        <!-- UI -->
-                        <div>
-                            <div class="w-10 h-10 rounded-full bg-white flex items-center justify-center mb-4 shadow-sm">
-                                <svg class="w-5 h-5 text-zinc-900" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"></path></svg>
-                            </div>
-                            <h4 class="font-bold text-lg mb-3 text-zinc-900">UI Design</h4>
-                            <ul class="space-y-2 text-sm opacity-60 font-medium leading-relaxed">
-                                <li>High fidelity visuals</li>
-                                <li>Component design</li>
-                                <li>Responsive layouts</li>
-                                <li>Motion design</li>
-                            </ul>
-                        </div>
-                        <!-- Systems -->
-                        <div>
-                            <div class="w-10 h-10 rounded-full bg-white flex items-center justify-center mb-4 shadow-sm">
-                                <svg class="w-5 h-5 text-zinc-900" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"></path></svg>
-                            </div>
-                            <h4 class="font-bold text-lg mb-3 text-zinc-900">Design Systems</h4>
-                            <ul class="space-y-2 text-sm opacity-60 font-medium leading-relaxed">
-                                <li>System governance</li>
-                                <li>Token architecture</li>
-                                <li>Component libraries</li>
-                                <li>Documentation</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
+        </section>
 
-                <!-- AI & Emerging Tech (Dark Card) -->
-                <div class="reveal apple-card bg-zinc-900 text-white p-10 rounded-[2.5rem] flex flex-col relative overflow-hidden">
-                    <div class="absolute top-0 right-0 w-64 h-64 bg-purple-500/20 blur-[80px] rounded-full pointer-events-none"></div>
-                    <div class="w-12 h-12 rounded-2xl bg-zinc-800 flex items-center justify-center mb-8 border border-zinc-700">
-                        <svg class="w-6 h-6 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
-                    </div>
-                    <h3 class="text-2xl font-bold mb-6 tracking-tight">AI & Emerging Tech</h3>
-                    <div class="space-y-8 relative z-10">
-                        <div>
-                            <h4 class="font-bold text-base mb-2 text-zinc-200">AI UX & LLM Interfaces</h4>
-                            <p class="text-sm opacity-50 leading-relaxed">Conversational UI, prompt engineering, and trust systems for generative AI.</p>
+        <!-- Certifications -->
+        <section class="section certs" id="certifications">
+            <div class="wrap">
+                <header class="section__head">
+                    <h2 class="h2">Certifications</h2>
+                    <p class="lead">Nine credentials from 2022 to 2025 across UX, AI, data and engineering.</p>
+                </header>
+                <ol class="certgrid">
+                    <li class="cert cert--feature" data-reveal style="--i:0">
+                        <div class="cert__top">
+                            <span class="cert__seal" aria-hidden="true">
+                                <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M24 4l4.6 3.4 5.7-.2 1.8 5.4 4.6 3.4-1.7 5.4 1.7 5.4-4.6 3.4-1.8 5.4-5.7-.2L24 40l-4.6-3.4-5.7.2-1.8-5.4-4.6-3.4 1.7-5.4-1.7-5.4 4.6-3.4 1.8-5.4 5.7.2z" pathLength="1"/><path d="m17 22.5 5 5 9-10" pathLength="1"/></svg>
+                            </span>
+                            <span class="cert__year">2024</span>
                         </div>
-                        <div>
-                            <h4 class="font-bold text-base mb-2 text-zinc-200">Agentic Workflows</h4>
-                            <p class="text-sm opacity-50 leading-relaxed">Designing for autonomous agents, HITL systems, and observability.</p>
-                        </div>
-                    </div>
-                </div>
+                        <p class="cert__kicker">Professional certificate</p>
+                        <h3 class="cert__name">Google UX Design</h3>
+                        <p class="cert__org">Issued by Google. Covers the full UX process, from research and wireframes to high-fidelity prototypes and usability studies.</p>
+                    </li>
+                    <li class="cert" data-reveal style="--i:1">
+                        <div class="cert__top"><span class="cert__mark" aria-hidden="true">Ms</span><span class="cert__year">2025</span></div>
+                        <h3 class="cert__name">Career Essentials in Generative AI</h3>
+                        <p class="cert__org">Microsoft and LinkedIn</p>
+                    </li>
+                    <li class="cert" data-reveal style="--i:2">
+                        <div class="cert__top"><span class="cert__mark" aria-hidden="true">in</span><span class="cert__year">2025</span></div>
+                        <h3 class="cert__name">Career Essentials in GitHub</h3>
+                        <p class="cert__org">LinkedIn Learning and GitHub</p>
+                    </li>
+                    <li class="cert" data-reveal style="--i:3">
+                        <div class="cert__top"><span class="cert__mark" aria-hidden="true">At</span><span class="cert__year">2025</span></div>
+                        <h3 class="cert__name">Agile Project Management</h3>
+                        <p class="cert__org">Atlassian and LinkedIn</p>
+                    </li>
+                    <li class="cert" data-reveal style="--i:4">
+                        <div class="cert__top"><span class="cert__mark" aria-hidden="true">Ms</span><span class="cert__year">2025</span></div>
+                        <h3 class="cert__name">Data Analysis</h3>
+                        <p class="cert__org">Microsoft</p>
+                    </li>
+                    <li class="cert" data-reveal style="--i:5">
+                        <div class="cert__top"><span class="cert__mark" aria-hidden="true">CA</span><span class="cert__year">2024</span></div>
+                        <h3 class="cert__name">Visual Elements of User Interface Design</h3>
+                        <p class="cert__org">California Institute of the Arts</p>
+                    </li>
+                    <li class="cert" data-reveal style="--i:6">
+                        <div class="cert__top"><span class="cert__mark" aria-hidden="true">Co</span><span class="cert__year">2024</span></div>
+                        <h3 class="cert__name">Work with Components in Figma</h3>
+                        <p class="cert__org">Coursera Project Network</p>
+                    </li>
+                    <li class="cert" data-reveal style="--i:7">
+                        <div class="cert__top"><span class="cert__mark" aria-hidden="true">G</span><span class="cert__year">2024</span></div>
+                        <h3 class="cert__name">Start the UX Design Process: Empathize, Define, and Ideate</h3>
+                        <p class="cert__org">Google</p>
+                    </li>
+                    <li class="cert" data-reveal style="--i:8">
+                        <div class="cert__top"><span class="cert__mark" aria-hidden="true">N</span><span class="cert__year">2022</span></div>
+                        <h3 class="cert__name">Advanced C++</h3>
+                        <p class="cert__org">NIIT</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
 
-                <!-- Product Delivery -->
-                <div class="reveal apple-card bg-white border border-zinc-200 p-10 rounded-[2.5rem]">
-                    <div class="w-12 h-12 rounded-2xl bg-zinc-50 flex items-center justify-center mb-8 border border-zinc-100">
-                        <svg class="w-6 h-6 text-zinc-900" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
-                    </div>
-                    <h3 class="text-2xl font-bold mb-6 text-zinc-900 tracking-tight">Delivery & Handoff</h3>
-                    <ul class="space-y-3 text-sm opacity-60 font-medium">
-                        <li class="flex items-center"><span class="w-1.5 h-1.5 rounded-full bg-zinc-400 mr-3"></span>Interactive Prototyping</li>
-                        <li class="flex items-center"><span class="w-1.5 h-1.5 rounded-full bg-zinc-400 mr-3"></span>Design QA</li>
-                        <li class="flex items-center"><span class="w-1.5 h-1.5 rounded-full bg-zinc-400 mr-3"></span>Dev Handoff Specs</li>
-                        <li class="flex items-center"><span class="w-1.5 h-1.5 rounded-full bg-zinc-400 mr-3"></span>Implementation Review</li>
+        <!-- About -->
+        <section class="section about" id="about">
+            <div class="wrap about__grid">
+                <h2 class="h2">About</h2>
+                <div class="about__body">
+                    <p class="about__lede">I'm a product designer based in Noida, India. For more than ten years I've turned messy, multi-sided problems into products that feel simple, across EdTech, FinTech, HealthTech, e-commerce and enterprise SaaS.</p>
+                    <p>I've led design teams, mentored designers and run hundreds of research conversations. What's changed recently is how far I can carry an idea myself: I design it, build it with AI tools, and put a working product in front of users while others are still writing the spec. I care about human-centered AI, accessibility, and systems that keep improving as people use them.</p>
+                    <dl class="facts">
+                        <div><dt>Experience</dt><dd>10+ years in product design</dd></div>
+                        <div><dt>Currently</dt><dd>Product designer, Quantum Quake</dd></div>
+                        <div><dt>Based in</dt><dd>Noida, India. Open to remote and relocation</dd></div>
+                        <div><dt>Elsewhere</dt><dd><a href="https://www.linkedin.com/in/vivek-kumar-463a19244/" target="_blank" rel="noopener">LinkedIn</a>, <a href="https://www.behance.net/vivekdesigner" target="_blank" rel="noopener">Behance</a></dd></div>
+                    </dl>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="contact" id="contact">
+            <div class="wrap">
+                <h2 class="contact__title">Hiring for a product that has to get it right?</h2>
+                <div class="contact__grid">
+                    <p class="contact__pitch">Bring me your most complex platform: the one with too many roles, too much data or an AI feature nobody trusts yet. I'll bring 10+ years of product design, the leadership to align a room, and the skills to build the first version myself.</p>
+                    <ul class="contact__points">
+                        <li>Product design and design leadership roles</li>
+                        <li>Enterprise SaaS, marketplaces, fintech and AI products</li>
+                        <li>Remote, hybrid or relocation</li>
                     </ul>
                 </div>
+                <div class="hero__actions contact__actions">
+                    <a href="mailto:vivek2601@hotmail.com?subject=Let%27s%20talk%20about%20a%20role" class="btn btn--solid">Start a conversation</a>
+                    <a href="https://www.linkedin.com/in/vivek-kumar-463a19244/" class="btn btn--ghost" target="_blank" rel="noopener">Connect on LinkedIn</a>
+                    <a href="https://www.behance.net/vivekdesigner" class="btn btn--ghost" target="_blank" rel="noopener">See more on Behance</a>
+                </div>
+            </div>
+        </section>
+    </main>
 
-                <!-- Growth -->
-                <div class="reveal apple-card bg-white border border-zinc-200 p-10 rounded-[2.5rem]">
-                    <div class="w-12 h-12 rounded-2xl bg-zinc-50 flex items-center justify-center mb-8 border border-zinc-100">
-                        <svg class="w-6 h-6 text-zinc-900" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path></svg>
-                    </div>
-                    <h3 class="text-2xl font-bold mb-6 text-zinc-900 tracking-tight">Growth Design</h3>
-                    <ul class="space-y-3 text-sm opacity-60 font-medium">
-                        <li class="flex items-center"><span class="w-1.5 h-1.5 rounded-full bg-zinc-400 mr-3"></span>Conversion Optimization</li>
-                        <li class="flex items-center"><span class="w-1.5 h-1.5 rounded-full bg-zinc-400 mr-3"></span>Funnel Analysis</li>
-                        <li class="flex items-center"><span class="w-1.5 h-1.5 rounded-full bg-zinc-400 mr-3"></span>A/B Testing</li>
-                        <li class="flex items-center"><span class="w-1.5 h-1.5 rounded-full bg-zinc-400 mr-3"></span>Onboarding Flows</li>
-                    </ul>
-                </div>
-
-                <!-- Specialized (Spans 1 col, maybe make it distinct) -->
-                <div class="reveal apple-card bg-blue-600 text-white p-10 rounded-[2.5rem] flex flex-col justify-between">
-                    <div>
-                        <h3 class="text-2xl font-bold mb-6 tracking-tight">Specialized</h3>
-                        <ul class="space-y-3 text-sm font-medium opacity-90">
-                            <li class="flex items-center"><svg class="w-4 h-4 mr-3 opacity-70" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Accessibility Audits</li>
-                            <li class="flex items-center"><svg class="w-4 h-4 mr-3 opacity-70" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Enterprise SaaS</li>
-                            <li class="flex items-center"><svg class="w-4 h-4 mr-3 opacity-70" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Data Visualization</li>
-                        </ul>
-                    </div>
-                    <div class="mt-8 pt-8 border-t border-white/20">
-                        <p class="text-xs opacity-70 font-medium">Need something specific?</p>
-                        <a href="mailto:Vivek2601@hotmail.com" class="inline-flex items-center mt-2 font-bold hover:opacity-80 transition-opacity">
-                            Contact Me <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Design Gallery Section -->
-    <section id="gallery" class="py-32 px-6 bg-[#fafafa]">
-        <div class="max-w-screen-xl mx-auto">
-            <div class="flex flex-col md:flex-row md:items-end justify-between mb-20 reveal">
-                <div class="max-w-xl">
-                    <h2 class="text-4xl md:text-6xl font-bold tracking-tight mb-4">Design Showcase.</h2>
-                    <p class="text-xl opacity-50">Visual explorations and component systems. Click to explore.</p>
-                </div>
-                <div class="mt-8 md:mt-0">
-                    <a href="https://www.behance.net/vivekdesigner" target="_blank" rel="noopener" class="text-blue-600 font-medium hover:underline flex items-center">
-                        View Behance
-                        <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path d="M14 5l7 7-7 7M5 12h16" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                        </svg>
-                    </a>
-                </div>
-            </div>
-            <div id="gallery-grid" class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
-                <!-- Gallery Item 1 -->
-                <div class="reveal gallery-item" role="button" tabindex="0" onclick="openLightbox(0)" onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); openLightbox(0); }">
-                    <img src="assets/Gallery/Sales NAlytics/Circle_Administration.webp" alt="SaaS Designs" style="object-fit:cover;object-position:left top;width:100%;height:100%;background:#f5f5f7;" onerror="this.onerror=null;this.src='assets/placeholder-thumb.svg';" loading="lazy">
-                    <div class="gallery-overlay">
-                        <div>
-                            <p class="text-[10px] uppercase font-bold tracking-widest opacity-70">Product</p>
-                            <p class="font-bold">SaaS Designs</p>
-                        </div>
-                    </div>
-                </div>
-                <!-- Gallery Item 2 -->
-                <div class="reveal gallery-item" role="button" tabindex="0" onclick="openLightbox(1)" onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); openLightbox(1); }">
-                    <img src="assets/Gallery/Fintrack/Dashboard V2 - Overview.webp" alt="Fintech Solution" style="object-fit:cover;object-position:left top;width:100%;height:100%;background:#f5f5f7;" onerror="this.onerror=null;this.src='assets/placeholder-thumb.svg';" loading="lazy">
-                    <div class="gallery-overlay">
-                        <div>
-                            <p class="text-[10px] uppercase font-bold tracking-widest opacity-70">Fintech</p>
-                            <p class="font-bold">Fintech Solution</p>
-                        </div>
-                    </div>
-                </div>
-                <!-- Gallery Item 3 -->
-                <div class="reveal gallery-item" role="button" tabindex="0" onclick="openLightbox(2)" onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); openLightbox(2); }">
-                    <img src="assets/Design Systems/Icon System/preview.jpg" alt="Icon System" style="object-fit:cover;width:100%;height:100%;background:#f5f5f7;" onerror="this.onerror=null;this.src='assets/placeholder-thumb.svg';" loading="lazy">
-                    <div class="gallery-overlay">
-                        <div>
-                            <p class="text-[10px] uppercase font-bold tracking-widest opacity-70">Branding</p>
-                            <p class="font-bold">Icon System</p>
-                        </div>
-                    </div>
-                </div>
-                <!-- Gallery Item 4 -->
-                <div class="reveal gallery-item" role="button" tabindex="0" onclick="openLightbox(3)" onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); openLightbox(3); }">
-                    <img src="assets/Gallery/px-conversions (3)/6.webp" alt="Control Saas Tool" style="object-fit:cover;object-position:left top;width:100%;height:100%;background:#f5f5f7;" onerror="this.onerror=null;this.src='assets/placeholder-thumb.svg';" loading="lazy">
-                    <div class="gallery-overlay">
-                        <div>
-                            <p class="text-[10px] uppercase font-bold tracking-widest opacity-70">Product</p>
-                            <p class="font-bold">Control Saas Tool</p>
-                        </div>
-                    </div>
-                </div>
-                <!-- Gallery Item 5 -->
-                <div class="reveal gallery-item" role="button" tabindex="0" onclick="openLightbox(4)" onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); openLightbox(4); }">
-                    <img src="assets/Design Systems/Type Study/preview.jpg" alt="Type Study" style="object-fit:cover;width:100%;height:100%;background:#f5f5f7;" onerror="this.onerror=null;this.src='assets/placeholder-thumb.svg';" loading="lazy">
-                    <div class="gallery-overlay">
-                        <div>
-                            <p class="text-[10px] uppercase font-bold tracking-widest opacity-70">Visual</p>
-                            <p class="font-bold">Type Study</p>
-                        </div>
-                    </div>
-                </div>
-                <!-- Gallery Item 6 -->
-                <div class="reveal gallery-item" role="button" tabindex="0" onclick="openLightbox(5)" onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); openLightbox(5); }">
-                    <img src="assets/Gallery/Desktop - 1.webp" alt="Parking Mobile app" style="object-fit:cover;object-position:left top;width:100%;height:100%;background:#f5f5f7;" onerror="this.onerror=null;this.src='assets/placeholder-thumb.svg';" loading="lazy">
-                    <div class="gallery-overlay">
-                        <div>
-                            <p class="text-[10px] uppercase font-bold tracking-widest opacity-70">Mobile App</p>
-                            <p class="font-bold">Parking Mobile app</p>
-                        </div>
-                    </div>
-                </div>
-                <!-- Gallery Item 7 -->
-                <div class="reveal gallery-item" role="button" tabindex="0" onclick="openLightbox(6)" onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); openLightbox(6); }">
-                    <img src="assets/Design Systems/Design Library/1 (7).webp" alt="Design Library" style="object-fit:cover;width:100%;height:100%;background:#f5f5f7;" onerror="this.onerror=null;this.src='assets/placeholder-thumb.svg';" loading="lazy">
-                    <div class="gallery-overlay">
-                        <div>
-                            <p class="text-[10px] uppercase font-bold tracking-widest opacity-70">Systems</p>
-                            <p class="font-bold">Design Library</p>
-                        </div>
-                    </div>
-                </div>
-                <!-- Gallery Item 8 -->
-                <div class="reveal gallery-item" role="button" tabindex="0" onclick="openLightbox(7)" onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); openLightbox(7); }">
-                    <img src="assets/Design Systems/Visionary Flow/preview.jpg" alt="Visionary Flow" style="object-fit:cover;width:100%;height:100%;background:#f5f5f7;" onerror="this.onerror=null;this.src='assets/placeholder-thumb.svg';" loading="lazy">
-                    <div class="gallery-overlay">
-                        <div>
-                            <p class="text-[10px] uppercase font-bold tracking-widest opacity-70">Spatial UI</p>
-                            <p class="font-bold">Visionary Flow</p>
-                        </div>
-                    </div>
-                </div>
-                <!-- Gallery Item 9 -->
-                <div class="reveal gallery-item" role="button" tabindex="0" onclick="openLightbox(8)" onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); openLightbox(8); }">
-                    <img src="assets/Gallery/Tinker.webp" alt="Website UI" style="object-fit:cover;width:100%;height:100%;background:#f5f5f7;" onerror="this.onerror=null;this.src='assets/placeholder-thumb.svg';" loading="lazy">
-                    <div class="gallery-overlay">
-                        <div>
-                            <p class="text-[10px] uppercase font-bold tracking-widest opacity-70">UI Design</p>
-                            <p class="font-bold">Website UI</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <!-- Lightbox Modal -->
-        <div id="lightbox" class="fixed inset-0 z-[100] hidden bg-black/95">
-            <button onclick="closeLightbox()" class="fixed top-6 right-6 z-[110] p-3 bg-white/10 hover:bg-white/20 rounded-full text-white transition-colors backdrop-blur-md">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
-            </button>
-            
-            <!-- Project Navigation Buttons -->
-            <button onclick="prevImage()" class="fixed left-6 top-1/2 -translate-y-1/2 z-[110] p-4 bg-white/10 hover:bg-white/20 text-white rounded-full transition-colors hidden md:block backdrop-blur-md group" title="Previous Image">
-                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
-            </button>
-            <button onclick="nextImage()" class="fixed right-6 top-1/2 -translate-y-1/2 z-[110] p-4 bg-white/10 hover:bg-white/20 text-white rounded-full transition-colors hidden md:block backdrop-blur-md group" title="Next Image">
-                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
-            </button>
-            
-            <!-- Info Overlay (Fixed Top Left) -->
-            <div class="fixed top-6 left-6 md:left-24 z-[105] text-white pointer-events-none max-w-xl drop-shadow-lg">
-                <span id="lightbox-category" class="text-blue-400 font-bold text-xs tracking-widest uppercase mb-2 block"></span>
-                <h3 id="lightbox-title" class="text-2xl md:text-3xl font-bold mb-2 tracking-tight"></h3>
-                <p id="lightbox-description" class="text-sm opacity-80 leading-relaxed hidden md:block"></p>
-            </div>
-
-            <!-- Horizontal Scroll Container -->
-            <div id="lightbox-images-container" class="flex w-full h-full" style="scrollbar-width: none; -ms-overflow-style: none;">
-                <!-- Images will be injected here as slides -->
-            </div>
-
-            <!-- Bottom Controls -->
-            <div class="fixed bottom-6 left-0 w-full flex justify-center items-center space-x-4 text-white z-[110] pointer-events-none">
-                <button id="lightbox-case-study" class="pointer-events-auto bg-white text-black px-6 py-3 rounded-full font-medium text-sm hover:opacity-90 transition-opacity" style="display:none;">Full Case Study</button>
-                <span id="lightbox-counter" class="text-xs font-bold opacity-50 tracking-widest bg-black/50 px-3 py-1 rounded-full backdrop-blur-md"></span>
-            </div>
-        </div>
-    </section>
-
-    <!-- Testimonials Section -->
-    <section id="testimonials" class="py-32 px-6 bg-white">
-        <div class="max-w-screen-xl mx-auto">
-            <div class="text-center mb-24 reveal">
-                <h2 class="text-4xl md:text-6xl font-bold tracking-tight">What people say.</h2>
-            </div>
-            
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <!-- Testimonial 1 -->
-                <div class="reveal apple-card bg-white border border-zinc-100 p-10 rounded-[2rem] flex flex-col">
-                    <div class="mb-8">
-                        <svg class="w-8 h-8 text-blue-500 opacity-20" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21L14.017 18C14.017 16.8954 14.9124 16 16.017 16H19.017V14H17.017C15.9124 14 15.017 13.1046 15.017 12V10C15.017 8.89543 15.9124 8 17.017 8H19.017V6H14.017V4H20.017V12C20.017 14.2091 18.2261 16 16.017 16H15.017V21H14.017ZM4.017 21L4.017 18C4.017 16.8954 4.91243 16 6.017 16H9.017V14H7.017C5.91243 14 5.017 13.1046 5.017 12V10C5.017 8.89543 5.91243 8 7.017 8H9.017V6H4.017V4H10.017V12C10.017 14.2091 8.22612 16 6.017 16H5.017V21H4.017Z"/></svg>
-                    </div>
-                    <p class="text-lg font-medium leading-relaxed mb-10">
-                        "Vivek has a rare ability to balance deep accessibility standards with a clean, modern aesthetic. He didn't just design an app; he designed a strategy."
-                    </p>
-                    <div class="mt-auto flex items-center">
-                        <div class="w-10 h-10 rounded-full bg-zinc-200 mr-4"></div>
-                        <div>
-                            <h6 class="font-bold text-sm">Sarah Jenkins</h6>
-                            <p class="text-[10px] opacity-40 uppercase font-bold tracking-widest">Design Lead, Finly</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Testimonial 2 -->
-                <div class="reveal apple-card bg-zinc-900 text-white p-10 rounded-[2rem] flex flex-col">
-                    <div class="mb-8">
-                         <svg class="w-8 h-8 text-white opacity-10" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21L14.017 18C14.017 16.8954 14.9124 16 16.017 16H19.017V14H17.017C15.9124 14 15.017 13.1046 15.017 12V10C15.017 8.89543 15.9124 8 17.017 8H19.017V6H14.017V4H20.017V12C20.017 14.2091 18.2261 16 16.017 16H15.017V21H14.017ZM4.017 21L4.017 18C4.017 16.8954 4.91243 16 6.017 16H9.017V14H7.017C5.91243 14 5.017 13.1046 5.017 12V10C5.017 8.89543 5.91243 8 7.017 8H9.017V6H4.017V4H10.017V12C10.017 14.2091 8.22612 16 6.017 16H5.017V21H4.017Z"/></svg>
-                    </div>
-                    <p class="text-lg font-medium leading-relaxed mb-10">
-                        "One of the few designers who truly understands the technical constraints of AI. Vivek’s 'Agentic Flows' framework changed how our users interact with data."
-                    </p>
-                    <div class="mt-auto flex items-center">
-                        <div class="w-10 h-10 rounded-full bg-zinc-800 mr-4"></div>
-                        <div>
-                            <h6 class="font-bold text-sm">Marcus Thorne</h6>
-                            <p class="text-[10px] opacity-40 uppercase font-bold tracking-widest">CTO, Aether AI</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Testimonial 3 -->
-                <div class="reveal apple-card bg-white border border-zinc-100 p-10 rounded-[2rem] flex flex-col">
-                    <div class="mb-8">
-                         <svg class="w-8 h-8 text-blue-500 opacity-20" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21L14.017 18C14.017 16.8954 14.9124 16 16.017 16H19.017V14H17.017C15.9124 14 15.017 13.1046 15.017 12V10C15.017 8.89543 15.9124 8 17.017 8H19.017V6H14.017V4H20.017V12C20.017 14.2091 18.2261 16 16.017 16H15.017V21H14.017ZM4.017 21L4.017 18C4.017 16.8954 4.91243 16 6.017 16H9.017V14H7.017C5.91243 14 5.017 13.1046 5.017 12V10C5.017 8.89543 5.91243 8 7.017 8H9.017V6H4.017V4H10.017V12C10.017 14.2091 8.22612 16 6.017 16H5.017V21H4.017Z"/></svg>
-                    </div>
-                    <p class="text-lg font-medium leading-relaxed mb-10">
-                        "Precision engineering meets uncompromising design. Vivek’s commitment to WCAG standards is industry-leading."
-                    </p>
-                    <div class="mt-auto flex items-center">
-                        <div class="w-10 h-10 rounded-full bg-zinc-200 mr-4"></div>
-                        <div>
-                            <h6 class="font-bold text-sm">Elena Rodriguez</h6>
-                            <p class="text-[10px] opacity-40 uppercase font-bold tracking-widest">Product Manager, Healthly</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Certifications Section -->
-    <section id="certifications" class="py-32 px-6 bg-[#f5f5f7]">
-        <div class="max-w-screen-xl mx-auto">
-            <div class="text-center mb-20 reveal">
-                <h2 class="text-3xl md:text-5xl font-bold tracking-tight mb-4">Credentials & Certifications.</h2>
-                <p class="text-lg opacity-50">Verified expertise in design systems and accessibility.</p>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                <!-- Career Essentials in Generative AI -->
-                <div class="reveal cert-badge p-8 rounded-3xl flex flex-col justify-between h-56">
-                    <div>
-                        <div class="w-10 h-10 bg-zinc-100 rounded-lg mb-4 flex items-center justify-center">
-                            <span class="text-xs font-bold opacity-30">M</span>
-                        </div>
-                        <h5 class="font-bold text-lg leading-tight">Career Essentials in Generative AI</h5>
-                        <p class="text-xs opacity-50 mt-1">Microsoft & LinkedIn</p>
-                        <p class="text-xs opacity-50 mt-1">Issued July 2025</p>
-                    </div>
-                    <span class="text-[10px] font-bold opacity-30 uppercase">Credential ID: 1154a7b6cd19...</span>
-                </div>
-                <!-- Google UX Design Professional Certificate -->
-                <div class="reveal cert-badge p-8 rounded-3xl flex flex-col justify-between h-56" style="transition-delay: 100ms">
-                    <div>
-                        <div class="w-10 h-10 bg-zinc-100 rounded-lg mb-4 flex items-center justify-center">
-                            <span class="text-xs font-bold opacity-30">G</span>
-                        </div>
-                        <h5 class="font-bold text-lg leading-tight">Google UX Design Professional Certificate</h5>
-                        <p class="text-xs opacity-50 mt-1">Google (Coursera)</p>
-                        <p class="text-xs opacity-50 mt-1">Issued May 2024</p>
-                    </div>
-                    <span class="text-[10px] font-bold opacity-30 uppercase">Credential ID: NFQK4NZTWCCT</span>
-                </div>
-                <!-- Start the UX Design Process: Empathize, Define, and Ideate -->
-                <div class="reveal cert-badge p-8 rounded-3xl flex flex-col justify-between h-56" style="transition-delay: 200ms">
-                    <div>
-                        <div class="w-10 h-10 bg-zinc-100 rounded-lg mb-4 flex items-center justify-center">
-                            <span class="text-xs font-bold opacity-30">G</span>
-                        </div>
-                        <h5 class="font-bold text-lg leading-tight">Start the UX Design Process: Empathize, Define, and Ideate</h5>
-                        <p class="text-xs opacity-50 mt-1">Google (Coursera)</p>
-                        <p class="text-xs opacity-50 mt-1">Issued May 2024</p>
-                    </div>
-                    <span class="text-[10px] font-bold opacity-30 uppercase">Credential ID: SFL7JUQT8E76</span>
-                </div>
-                <!-- Visual Elements of User Interface Design -->
-                <div class="reveal cert-badge p-8 rounded-3xl flex flex-col justify-between h-56" style="transition-delay: 300ms">
-                    <div>
-                        <div class="w-10 h-10 bg-zinc-100 rounded-lg mb-4 flex items-center justify-center">
-                            <span class="text-xs font-bold opacity-30">C</span>
-                        </div>
-                        <h5 class="font-bold text-lg leading-tight">Visual Elements of User Interface Design</h5>
-                        <p class="text-xs opacity-50 mt-1">California Institute of the Arts</p>
-                        <p class="text-xs opacity-50 mt-1">Issued June 2024</p>
-                    </div>
-                    <span class="text-[10px] font-bold opacity-30 uppercase">Credential ID: X8CFKVUNYMDP</span>
-                </div>
-                <!-- ADVANCED C++ -->
-                <div class="reveal cert-badge p-8 rounded-3xl flex flex-col justify-between h-56" style="transition-delay: 400ms">
-                    <div>
-                        <div class="w-10 h-10 bg-zinc-100 rounded-lg mb-4 flex items-center justify-center">
-                            <span class="text-xs font-bold opacity-30">C</span>
-                        </div>
-                        <h5 class="font-bold text-lg leading-tight">ADVANCED C++</h5>
-                        <p class="text-xs opacity-50 mt-1">NIIT Limited</p>
-                        <p class="text-xs opacity-50 mt-1">Issued Oct 2022</p>
-                    </div>
-                    <span class="text-[10px] font-bold opacity-30 uppercase">Credential ID: 16APZZZZZ3322</span>
-                </div>
-                <!-- Work with Components in Figma -->
-                <div class="reveal cert-badge p-8 rounded-3xl flex flex-col justify-between h-56" style="transition-delay: 500ms">
-                    <div>
-                        <div class="w-10 h-10 bg-zinc-100 rounded-lg mb-4 flex items-center justify-center">
-                            <span class="text-xs font-bold opacity-30">F</span>
-                        </div>
-                        <h5 class="font-bold text-lg leading-tight">Work with Components in Figma</h5>
-                        <p class="text-xs opacity-50 mt-1">Coursera Project Network</p>
-                        <p class="text-xs opacity-50 mt-1">Issued June 2024</p>
-                    </div>
-                    <span class="text-[10px] font-bold opacity-30 uppercase">Credential ID: X8CFKVUNYMDP</span>
-                </div>
-                <!-- Data Analysis by Microsoft -->
-                <div class="reveal cert-badge p-8 rounded-3xl flex flex-col justify-between h-56" style="transition-delay: 600ms">
-                    <div>
-                        <div class="w-10 h-10 bg-zinc-100 rounded-lg mb-4 flex items-center justify-center">
-                            <span class="text-xs font-bold opacity-30">M</span>
-                        </div>
-                        <h5 class="font-bold text-lg leading-tight">Data Analysis by Microsoft</h5>
-                        <p class="text-xs opacity-50 mt-1">Microsoft</p>
-                        <p class="text-xs opacity-50 mt-1">Issued June 2025</p>
-                    </div>
-                    <span class="text-[10px] font-bold opacity-30 uppercase">Credential ID: XKCFK56NYMDP</span>
-                </div>
-                <!-- Atlassian Agile Project Management Professional Certificate -->
-                <div class="reveal cert-badge p-8 rounded-3xl flex flex-col justify-between h-56" style="transition-delay: 700ms">
-                    <div>
-                        <div class="w-10 h-10 bg-zinc-100 rounded-lg mb-4 flex items-center justify-center">
-                            <span class="text-xs font-bold opacity-30">A</span>
-                        </div>
-                        <h5 class="font-bold text-lg leading-tight">Atlassian Agile Project Management Professional Certificate</h5>
-                        <p class="text-xs opacity-50 mt-1">Atlassian & LinkedIn</p>
-                        <p class="text-xs opacity-50 mt-1">Issued June 2025</p>
-                    </div>
-                    <span class="text-[10px] font-bold opacity-30 uppercase">Credential ID: 2fc082276543fa4a570f04134b...</span>
-                </div>
-                <!-- Career Essentials in GitHub Professional Certificate -->
-                <div class="reveal cert-badge p-8 rounded-3xl flex flex-col justify-between h-56" style="transition-delay: 800ms">
-                    <div>
-                        <div class="w-10 h-10 bg-zinc-100 rounded-lg mb-4 flex items-center justify-center">
-                            <span class="text-xs font-bold opacity-30">G</span>
-                        </div>
-                        <h5 class="font-bold text-lg leading-tight">Career Essentials in GitHub Professional Certificate</h5>
-                        <p class="text-xs opacity-50 mt-1">LinkedIn Learning & GitHub</p>
-                        <p class="text-xs opacity-50 mt-1">Issued July 2025</p>
-                    </div>
-                    <span class="text-[10px] font-bold opacity-30 uppercase">Credential ID: 60f523e25aa4e7bba9e9fa6</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Connect Now Section -->
-    <section id="connect" class="py-40 px-6 text-center reveal">
-        <div class="max-w-4xl mx-auto">
-            <h3 class="text-5xl md:text-7xl font-bold mb-8 tracking-tighter">Let's build something inclusive.</h3>
-            <p class="text-xl md:text-2xl opacity-50 mb-12 leading-relaxed">I’m always open to discussing new products, design systems, or accessibility challenges.</p>
-            
-            <div class="flex flex-col md:flex-row items-center justify-center space-y-4 md:space-y-0 md:space-x-6">
-                <a href="mailto:Vivek2601@hotmail.com" class="btn-apple text-xl px-12 py-5 shadow-2xl hover:shadow-black/20 active:scale-95 w-full md:w-auto">
-                    Email Me
-                </a>
-                <a href="https://www.linkedin.com/in/vivek-kumar-463a19244/" target="_blank" rel="noopener" class="bg-white border border-zinc-200 text-xl px-12 py-5 rounded-full font-medium hover:bg-zinc-50 transition-colors w-full md:w-auto">
-                    LinkedIn
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="bg-[#f5f5f7] pt-24 pb-12 px-6">
-        <div class="max-w-screen-lg mx-auto">
-            <div class="pt-8 border-t border-zinc-300 text-[11px] opacity-40 font-medium">
-                <div class="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
-                    <div class="flex flex-col md:flex-row md:items-center">
-                        <p class="mr-6 font-bold text-zinc-900 opacity-100">Vivek Kumar</p>
-                        <p class="mr-6">Copyright © 2024. Handcrafted with precision.</p>
-                        <div class="flex space-x-4 mt-2 md:mt-0">
-                            <a href="#" class="hover:underline">Privacy</a>
-                            <a href="#" class="hover:underline">Cookies</a>
-                        </div>
-                    </div>
-                    <div class="flex items-center space-x-2">
-                        <div class="w-2 h-2 rounded-full bg-[#22c55e] animate-pulse"></div>
-                        <p>Available for new projects</p>
-                    </div>
-                </div>
-            </div>
+    <footer class="footer">
+        <div class="wrap footer__inner">
+            <span>© <span id="year">2026</span> Vivek Kumar</span>
+            <span>Designed and built by Vivek, with AI as a collaborator</span>
         </div>
     </footer>
 
-    <script src="js/script.js" defer></script>
+    <!-- Product viewer -->
+    <dialog class="viewer" id="viewer" aria-labelledby="viewer-title">
+        <div class="viewer__bar">
+            <div>
+                <h2 id="viewer-title" class="viewer__title"></h2>
+                <p class="viewer__role" id="viewer-role"></p>
+            </div>
+            <button class="round round--light" id="viewer-close" aria-label="Close viewer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+        </div>
+        <div class="viewer__stage" id="viewer-stage"></div>
+        <div class="viewer__nav">
+            <button class="round round--light" id="viewer-prev" aria-label="Previous image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+            <span class="viewer__count" id="viewer-count" aria-live="polite"></span>
+            <button class="round round--light" id="viewer-next" aria-label="Next image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
+    </dialog>
+
+    <script src="js/script.js"></script>
 </body>
 </html>

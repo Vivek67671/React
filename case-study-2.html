@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Case Study 2: Designing a Better Checkout Experience</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Better checkout case study | Vivek Kumar</title>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZVG3WZK5H9"></script>
     <script>
@@ -12,125 +13,140 @@
 
       gtag('config', 'G-ZVG3WZK5H9');
     </script>
-    <style>
-        body { font-family: 'Inter', Arial, sans-serif; background: #fafafa; color: #222; margin: 0; padding: 0; }
-        main { max-width: 800px; margin: 40px auto; background: #fff; border-radius: 24px; box-shadow: 0 4px 24px rgba(0,0,0,0.04); padding: 40px; }
-        h1 { font-size: 2.5rem; margin-bottom: 1.5rem; }
-        h2 { font-size: 1.5rem; margin-top: 2rem; margin-bottom: 1rem; }
-        h3 { font-size: 1.1rem; margin-top: 1.2rem; margin-bottom: 0.7rem; }
-        ul { margin-left: 1.5rem; }
-        .img-placeholder { background: #f5f5f7; color: #aaa; border: 1px dashed #ccc; border-radius: 12px; height: 120px; display: flex; align-items: center; justify-content: center; margin: 16px 0; font-size: 1rem; }
-        section { margin-bottom: 2rem; }
-        .back-to-work-btn {
-            position: fixed;
-            top: 24px;
-            left: 24px;
-            z-index: 100;
-            background: #1d1d1f;
-            color: #ffffff;
-            padding: 10px 20px;
-            border-radius: 99px;
-            font-weight: 500;
-            text-decoration: none;
-            transition: all 0.3s ease;
-            display: inline-flex;
-            align-items: center;
-            font-size: 0.9rem;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
-        }
-        .back-to-work-btn:hover {
-            background: #000000;
-            transform: translateY(-2px);
-            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
-            color: #ffffff;
-            text-decoration: none;
-        }
-        .back-to-work-btn svg {
-            width: 1.1rem;
-            height: 1.1rem;
-            margin-right: 0.5rem;
-        }
-        @media (max-width: 768px) {
-            .back-to-work-btn {
-                top: 16px;
-                left: 16px;
-                padding: 8px 16px;
-                font-size: 0.8rem;
-            }
-        }
-    </style>
+    <meta name="description" content="A redesign of ordering, checkout and order tracking for a food service built around one promise: comfort at your office.">
+    <meta property="og:title" content="Better checkout case study | Vivek Kumar">
+    <meta property="og:description" content="A redesign of ordering, checkout and order tracking for a food service built around one promise: comfort at your office.">
+    <meta property="og:type" content="article">
+    <meta name="theme-color" content="#FBFBFA">
+    <link rel="icon" href="assets/brand/favicon.ico" sizes="48x48">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/brand/favicon-32.png">
+    <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png"><circle cx=%2250%22 cy=%2250%22 r=%2250%22 fill=%22black%22/></svg>">
+    <script>document.documentElement.classList.add('js');</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <main>
-        <a href="index.html#work" class="back-to-work-btn">
-            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
-            Back to Case Studies
-        </a>
-        <h1>Designing a Better Checkout Experience</h1>
-        <section>
-            <h2>Project Overview</h2>
-            <p>The app allows users to order food from a variety of delicious cuisine directly to their office, as well as provide a way to track their order(s) and suggest meal combinations. The business is specific about its audience, who are the working class citizens. Most users complain about navigation, bad UI, complex checkout, and lack of order tracking. This case study focuses on improving these UX/UI challenges.</p>
-            <!-- Image Placeholder -->
-            <div class="img-placeholder">[Project Visual Here]</div>
-        </section>
-        <section>
-            <h2>Goals and Objectives</h2>
-            <ul>
-                <li>Improve and design a better food tracking experience</li>
-                <li>Mobile design approach</li>
-                <li>Minimal UI (modern and fresh)</li>
-                <li>Easy navigation, fewer user actions</li>
-            </ul>
-        </section>
-        <section>
-            <h2>Understanding the Problem</h2>
-            <p>Designed for an emerging chef offering food services to working-class people. The core purpose: "Comfort at your office." The project was broken into modules for detailed attention and solution development.</p>
-        </section>
-        <section>
-            <h2>Research and Analysis</h2>
-            <ul>
-                <li>Competitive analysis of food delivery apps</li>
-                <li>Survey of working-class people (ages 23–30)</li>
-                <li>Key issues: price discrepancies, unclear delivery times, poor navigation, food quality, complicated menus</li>
-            </ul>
-            <!-- Image Placeholder -->
-            <div class="img-placeholder">[Survey Findings Image]</div>
-        </section>
-        <section>
-            <h2>User Persona</h2>
-            <p>Persona created from survey and interview data to better understand the target audience and their needs.</p>
-            <!-- Image Placeholder -->
-            <div class="img-placeholder">[User Persona Image]</div>
-        </section>
-        <section>
-            <h2>User Flows</h2>
-            <p>Defined navigation flow for the app to make ordering easy and memorable. Only 4 clicks needed to order a meal.</p>
-            <!-- Image Placeholder -->
-            <div class="img-placeholder">[User Flows Image]</div>
-        </section>
-        <section>
-            <h2>User Storyboard and Sketches</h2>
-            <p>Storyboard and sketches helped empathize with the user journey and spot challenges. Several iterations led to a solution for better food tracking.</p>
-            <!-- Image Placeholders -->
-            <div class="img-placeholder">[Sketch 1]</div>
-            <div class="img-placeholder">[Sketch 2]</div>
-            <div class="img-placeholder">[Sketch 3]</div>
-        </section>
-        <section>
-            <h2>Wireframing</h2>
-            <p>Low-fidelity wireframes provided a clearer picture of the interface and content structure, connecting screens for a seamless experience.</p>
-            <!-- Image Placeholder -->
-            <div class="img-placeholder">[Wireframe Image]</div>
-        </section>
-        <section>
-            <h2>High Fidelity & Prototyping</h2>
-            <h3>Ordering Food</h3>
-            <p>Splash screen, signup, home page, dish selection, sides/drinks, dark/light mode, and custom combos for faster ordering.</p>
-            <!-- Image Placeholder -->
-            <div class="img-placeholder">[Ordering Food Image]</div>
-            <h3>Order Tracking</h3>
-            <p>Simple, user-friendly tracking solution. Confirmation screen, order progress, rider tracking, location updates, and call option.</p>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="nav" id="nav">
+        <div class="nav__inner">
+            <a href="index.html" class="nav__brand"><img class="nav__logo" src="assets/brand/logo-128.png" alt="" width="28" height="28"><span>Vivek Kumar</span></a>
+            <nav class="nav__links" aria-label="Primary">
+                <a href="index.html#expertise">Expertise</a>
+                <a href="index.html#work" class="is-active">Work</a>
+                <a href="index.html#built">Built</a>
+                <a href="index.html#story">Story</a>
+                <a href="index.html#impact">Impact</a>
+                <a href="index.html#about">About</a>
+            </nav>
+            <a href="#contact" class="nav__cta">Get in touch</a>
+            <button class="nav__menu" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+                <span></span><span></span>
+            </button>
+        </div>
+        <div class="menu" id="menu" hidden>
+            <a href="index.html#expertise">Expertise</a>
+            <a href="index.html#work">Work</a>
+            <a href="index.html#build">Build</a>
+            <a href="index.html#built">Built</a>
+            <a href="index.html#story">Story</a>
+            <a href="index.html#products">Products</a>
+            <a href="index.html#impact">Impact</a>
+            <a href="index.html#about">About</a>
+            <a href="#contact">Get in touch</a>
+        </div>
+    </header>
+
+    <main id="main">
+        <article>
+            <header class="cs-hero wrap">
+                <a href="index.html#case-studies" class="cs-back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>All case studies</a>
+                <p class="hero__intro">Food delivery, mobile app</p>
+                <h1 class="cs-title">A faster way to order lunch to the office</h1>
+                <p class="lead cs-lead">A redesign of ordering, checkout and order tracking for a food service built around one promise: comfort at your office.</p>
+                <dl class="cs-facts"><div><dt>Role</dt><dd>Product designer</dd></div><div><dt>Platform</dt><dd>iOS and Android</dd></div><div><dt>Audience</dt><dd>Office workers aged 23 to 30</dd></div><div><dt>Scope</dt><dd>Research, flows, UI, prototyping</dd></div></dl>
+            </header>
+
+            <figure class="case__media cs-cover" data-reveal>
+                <img src="assets/web/cases/checkout-cover.webp" alt="Food ordering app screens: home, dish detail and cart" width="2000" height="1049" decoding="async" fetchpriority="high">
+            </figure>
+
+            <section class="cs-results wrap" aria-label="Results">
+                <ul class="metrics"><li><span class="metric">+40%</span><span class="metric__label">User retention</span></li><li><span class="metric">4</span><span class="metric__label">Taps to order a meal</span></li><li><span class="metric">5</span><span class="metric__label">Research-to-prototype stages</span></li></ul>
+            </section>
+
+            <section class="cs-section wrap">
+                <h2 class="cs-h2">Overview</h2>
+                <div class="cs-body"><p>The app lets office workers order from a range of cuisines straight to their desk, track orders and get meal suggestions. Users complained about navigation, a dated interface, a complicated checkout and no order tracking.</p><ul><li>A better order tracking experience</li><li>Mobile first</li><li>A minimal, fresh interface</li><li>Easier navigation with fewer steps</li></ul></div>
+                <figure class="cs-fig" data-reveal><img src="assets/web/cases/checkout-process.webp" alt="Design process from understanding to high fidelity" width="2000" height="545" loading="lazy" decoding="async"></figure>
+            </section>
+
+            <section class="cs-section wrap">
+                <h2 class="cs-h2">Research</h2>
+                <div class="cs-body"><ul><li>Competitive analysis of food delivery apps</li><li>A survey of office workers aged 23 to 30</li><li>Key issues: price discrepancies, unclear delivery times, poor navigation, food quality and complicated menus</li></ul></div>
+                <figure class="cs-fig" data-reveal><img src="assets/web/cases/checkout-audience.webp" alt="Target audience summary" width="2000" height="932" loading="lazy" decoding="async"></figure>
+                <figure class="cs-fig" data-reveal><img src="assets/web/cases/checkout-persona.webp" alt="User persona built from survey and interview data" width="2000" height="1283" loading="lazy" decoding="async"></figure>
+            </section>
+
+            <section class="cs-section wrap">
+                <h2 class="cs-h2">Flows</h2>
+                <div class="cs-body"><p>The navigation flow was designed so ordering a meal takes only four taps.</p></div>
+                <figure class="cs-fig" data-reveal><img src="assets/web/cases/checkout-flow.webp" alt="User flow from sign-up to order confirmation" width="2000" height="1594" loading="lazy" decoding="async"></figure>
+            </section>
+
+            <section class="cs-section wrap">
+                <h2 class="cs-h2">Sketches and wireframes</h2>
+                <div class="cs-body"><p>Storyboards and sketches helped empathize with the user journey and spot problems early. Several rounds led to a clearer tracking experience.</p></div>
+                <figure class="cs-fig" data-reveal><img src="assets/web/cases/checkout-sketch-1.webp" alt="Storyboard of the ordering journey" width="2000" height="1444" loading="lazy" decoding="async"></figure>
+                <figure class="cs-fig" data-reveal><div class="cs-pair"><img src="assets/web/cases/checkout-sketch-2.webp" alt="Order tracking sketches" width="2000" height="957" loading="lazy" decoding="async"><img src="assets/web/cases/checkout-sketch-3.webp" alt="Plated cuisine sketches" width="2000" height="1160" loading="lazy" decoding="async"></div></figure>
+                <figure class="cs-fig" data-reveal><img src="assets/web/cases/checkout-wire.webp" alt="Low-fidelity wireframes connected into a flow" width="2000" height="1450" loading="lazy" decoding="async"></figure>
+            </section>
+
+            <section class="cs-section wrap">
+                <h2 class="cs-h2">High fidelity</h2>
+                <div class="cs-body"><h3>Ordering</h3><p>Sign-up, home, dish selection, sides and drinks, light and dark mode, and custom combos for faster repeat orders.</p></div>
+                <figure class="cs-fig" data-reveal><img src="assets/web/cases/checkout-style.webp" alt="Color scheme and typography" width="2000" height="1001" loading="lazy" decoding="async"></figure>
+                <div class="cs-body"><h3>Tracking</h3><p>Confirmation, order progress, live rider location and a one-tap call option.</p></div>
+                <figure class="cs-fig" data-reveal><img src="assets/web/cases/checkout-tracking.webp" alt="Order tracking screens with rider map" width="2000" height="1048" loading="lazy" decoding="async"></figure>
+            </section>
+        </article>
+
+        <div class="wrap">
+            <a class="cs-next" href="case-study-3.html">
+                <span class="cs-next__label">Next case study</span>
+                <span class="cs-next__title">OpsLyft website</span>
+                <span class="cs-next__meta">B2B SaaS website redesign</span>
+            </a>
+        </div>
+
+        <section class="contact" id="contact">
+            <div class="wrap">
+                <h2 class="contact__title">Hiring for a product that has to get it right?</h2>
+                <div class="contact__grid">
+                    <p class="contact__pitch">Bring me your most complex platform. I'll bring 10+ years of product design, the leadership to align a room, and the skills to build the first version myself.</p>
+                    <ul class="contact__points">
+                        <li>Product design and design leadership roles</li>
+                        <li>Enterprise SaaS, marketplaces, fintech and AI products</li>
+                        <li>Remote, hybrid or relocation</li>
+                    </ul>
+                </div>
+                <div class="hero__actions contact__actions">
+                    <a href="mailto:vivek2601@hotmail.com?subject=Let%27s%20talk%20about%20a%20role" class="btn btn--solid">Start a conversation</a>
+                    <a href="https://www.linkedin.com/in/vivek-kumar-463a19244/" class="btn btn--ghost" target="_blank" rel="noopener">Connect on LinkedIn</a>
+                </div>
+            </div>
         </section>
     </main>
+
+    <footer class="footer">
+        <div class="wrap footer__inner">
+            <span>© <span id="year">2026</span> Vivek Kumar</span>
+            <span>Designed and built by Vivek, with AI as a collaborator</span>
+        </div>
+    </footer>
+
+    <script src="js/case.js"></script>
 </body>
 </html>

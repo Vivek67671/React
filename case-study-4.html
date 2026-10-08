@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Case Study 4: Budget Management UX</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi-cloud budgets case study | Vivek Kumar</title>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZVG3WZK5H9"></script>
     <script>
@@ -12,123 +13,141 @@
 
       gtag('config', 'G-ZVG3WZK5H9');
     </script>
-    <style>
-        body { font-family: 'Inter', Arial, sans-serif; background: #fafafa; color: #222; margin: 0; padding: 0; }
-        main { max-width: 800px; margin: 40px auto; background: #fff; border-radius: 24px; box-shadow: 0 4px 24px rgba(0,0,0,0.04); padding: 40px; }
-        h1 { font-size: 2.5rem; margin-bottom: 1.5rem; }
-        h2 { font-size: 1.5rem; margin-top: 2rem; margin-bottom: 1rem; }
-        h3 { font-size: 1.1rem; margin-top: 1.2rem; margin-bottom: 0.7rem; }
-        ul { margin-left: 1.5rem; }
-        .img-placeholder { background: #f5f5f7; color: #aaa; border: 1px dashed #ccc; border-radius: 12px; height: 120px; display: flex; align-items: center; justify-content: center; margin: 16px 0; font-size: 1rem; }
-        section { margin-bottom: 2rem; }
-        .back-to-work-btn {
-            position: fixed;
-            top: 24px;
-            left: 24px;
-            z-index: 100;
-            background: #1d1d1f;
-            color: #ffffff;
-            padding: 10px 20px;
-            border-radius: 99px;
-            font-weight: 500;
-            text-decoration: none;
-            transition: all 0.3s ease;
-            display: inline-flex;
-            align-items: center;
-            font-size: 0.9rem;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
-        }
-        .back-to-work-btn:hover {
-            background: #000000;
-            transform: translateY(-2px);
-            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
-            color: #ffffff;
-            text-decoration: none;
-        }
-        .back-to-work-btn svg {
-            width: 1.1rem;
-            height: 1.1rem;
-            margin-right: 0.5rem;
-        }
-        @media (max-width: 768px) {
-            .back-to-work-btn {
-                top: 16px;
-                left: 16px;
-                padding: 8px 16px;
-                font-size: 0.8rem;
-            }
-        }
-    </style>
+    <meta name="description" content="A FinOps feature that helps engineering leaders create, track and understand budgets across multiple cloud providers, so they can act before spend gets out of hand.">
+    <meta property="og:title" content="Multi-cloud budgets case study | Vivek Kumar">
+    <meta property="og:description" content="A FinOps feature that helps engineering leaders create, track and understand budgets across multiple cloud providers, so they can act before spend gets out of hand.">
+    <meta property="og:type" content="article">
+    <meta name="theme-color" content="#FBFBFA">
+    <link rel="icon" href="assets/brand/favicon.ico" sizes="48x48">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/brand/favicon-32.png">
+    <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png"><circle cx=%2250%22 cy=%2250%22 r=%2250%22 fill=%22black%22/></svg>">
+    <script>document.documentElement.classList.add('js');</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <main>
-        <a href="index.html#work" class="back-to-work-btn">
-            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
-            Back to Case Studies
-        </a>
-        <h1>Budget Management: A UX Case Study</h1>
-        <section>
-            <h2>Project Overview</h2>
-            <p>Designing a seamless budget management experience for organizations using multiple cloud providers. The case study focuses on solving the challenges of tracking, allocating, and controlling cloud spend across platforms.</p>
-            <!-- Image Placeholder -->
-            <div class="img-placeholder">[Cloud Budget Management Illustration]</div>
-        </section>
-        <section>
-            <h2>Introduction</h2>
-            <p>With the growing adoption of cloud services, organizations increasingly use multiple cloud providers for redundancy, cost optimization, and leveraging unique features. This brings challenges in tracking and managing budgets across providers.</p>
-            <!-- Image Placeholder -->
-            <div class="img-placeholder">[Cloud Budget Management Illustration]</div>
-        </section>
-        <section>
-            <h2>Problem Statement</h2>
-            <p>DevOps Managers need to accurately forecast and allocate cloud budgets in multi-cloud environments, but projections often miss critical factors, making budget management difficult.</p>
-        </section>
-        <section>
-            <h2>Goal</h2>
-            <p>Design user experience for technical personas (FinOps/DevOps Managers/CTO) to create, track, and understand budgets for multiple cloud platforms.</p>
-        </section>
-        <section>
-            <h2>Understanding and Research</h2>
-            <p>Interviews with clients revealed the need for clarity on budget health, customizable alerts, and access to trends for informed decisions.</p>
-        </section>
-        <section>
-            <h2>Initial Learning</h2>
-            <ul>
-                <li>No clarity on budget health status</li>
-                <li>Need for customizable thresholds for alerts</li>
-                <li>Trends help stakeholders make decisions</li>
-            </ul>
-        </section>
-        <section>
-            <h2>Ideation Process</h2>
-            <p>Mapped user flows, sketched layouts, and identified core features. Split features into two main sections to address user goals and pain points.</p>
-            <!-- Image Placeholders -->
-            <div class="img-placeholder">[Sketches and Wireframes]</div>
-        </section>
-        <section>
-            <h2>Design Iteration 1</h2>
-            <p>Delivered a dashboard to display current spending, create budgets, and configure alerts. Easy-to-read graphs and pre-set alerts help users assess budget health.</p>
-            <!-- Image Placeholders -->
-            <div class="img-placeholder">[Dashboard and Graphs]</div>
-        </section>
-        <section>
-            <h2>Design Iteration 2</h2>
-            <p>Updated design for multi-cloud support, improved budget period display, dynamic preview section, and refined alert configuration.</p>
-            <!-- Image Placeholders -->
-            <div class="img-placeholder">[Multi-cloud UI and Alerts]</div>
-        </section>
-        <section>
-            <h2>Business Impact</h2>
-            <ul>
-                <li>Monthly Recurring Revenue (MRR) increased by 11–13%</li>
-                <li>Adoption rate increased with new and existing customers</li>
-                <li>Task success rate reached 86%, above industry benchmark</li>
-            </ul>
-        </section>
-        <section>
-            <h2>Outcomes & Takeaways</h2>
-            <p>Combining creativity with practicality to meet user needs. Key insights gained through research, iteration, and feedback.</p>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="nav" id="nav">
+        <div class="nav__inner">
+            <a href="index.html" class="nav__brand"><img class="nav__logo" src="assets/brand/logo-128.png" alt="" width="28" height="28"><span>Vivek Kumar</span></a>
+            <nav class="nav__links" aria-label="Primary">
+                <a href="index.html#expertise">Expertise</a>
+                <a href="index.html#work" class="is-active">Work</a>
+                <a href="index.html#built">Built</a>
+                <a href="index.html#story">Story</a>
+                <a href="index.html#impact">Impact</a>
+                <a href="index.html#about">About</a>
+            </nav>
+            <a href="#contact" class="nav__cta">Get in touch</a>
+            <button class="nav__menu" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+                <span></span><span></span>
+            </button>
+        </div>
+        <div class="menu" id="menu" hidden>
+            <a href="index.html#expertise">Expertise</a>
+            <a href="index.html#work">Work</a>
+            <a href="index.html#build">Build</a>
+            <a href="index.html#built">Built</a>
+            <a href="index.html#story">Story</a>
+            <a href="index.html#products">Products</a>
+            <a href="index.html#impact">Impact</a>
+            <a href="index.html#about">About</a>
+            <a href="#contact">Get in touch</a>
+        </div>
+    </header>
+
+    <main id="main">
+        <article>
+            <header class="cs-hero wrap">
+                <a href="index.html#case-studies" class="cs-back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>All case studies</a>
+                <p class="hero__intro">FinOps, enterprise SaaS</p>
+                <h1 class="cs-title">Budget management for teams running on many clouds</h1>
+                <p class="lead cs-lead">A FinOps feature that helps engineering leaders create, track and understand budgets across multiple cloud providers, so they can act before spend gets out of hand.</p>
+                <dl class="cs-facts"><div><dt>Role</dt><dd>UX designer</dd></div><div><dt>Team</dt><dd>Product manager, UI/UX designer, backend developer</dd></div><div><dt>Timeline</dt><dd>1.5 months</dd></div><div><dt>Scope</dt><dd>Product research, user research, product design</dd></div></dl>
+            </header>
+
+            <figure class="case__media cs-cover" data-reveal>
+                <img src="assets/web/cloud-budget.webp" alt="Budget creation flow and budget health table across cloud providers" width="2000" height="1137" decoding="async" fetchpriority="high">
+            </figure>
+
+            <section class="cs-results wrap" aria-label="Results">
+                <ul class="metrics"><li><span class="metric">+13%</span><span class="metric__label">Monthly recurring revenue, up 11 to 13%</span></li><li><span class="metric">86%</span><span class="metric__label">Task success rate, above industry benchmark</span></li><li><span class="metric">1.5</span><span class="metric__label">Months from research to shipped design</span></li></ul>
+            </section>
+
+            <section class="cs-section wrap">
+                <h2 class="cs-h2">Context</h2>
+                <div class="cs-body"><p>Organizations increasingly run on several cloud providers for redundancy, cost and capability. That makes tracking and managing budgets across providers genuinely hard.</p><p><strong>Problem:</strong> DevOps managers need to forecast and allocate cloud budgets accurately in multi-cloud environments, but projections often miss critical factors.</p><p><strong>Goal:</strong> design an experience that lets technical personas (FinOps leads, DevOps managers and CTOs) create, track and understand budgets across platforms.</p></div>
+                <figure class="cs-fig" data-reveal><img src="assets/web/cases/cloud-modules.webp" alt="Two modules: budget creation and budget management" width="2000" height="500" loading="lazy" decoding="async"></figure>
+            </section>
+
+            <section class="cs-section wrap">
+                <h2 class="cs-h2">Research</h2>
+                <div class="cs-body"><p>Client interviews pointed to three needs:</p><ul><li>No clear read on budget health</li><li>Customizable thresholds for alerts</li><li>Trends that help stakeholders decide</li></ul></div>
+                <figure class="cs-fig" data-reveal><img src="assets/web/cases/cloud-stories.webp" alt="User stories and tasks mapped for each module" width="1400" height="711" loading="lazy" decoding="async"></figure>
+            </section>
+
+            <section class="cs-section wrap">
+                <h2 class="cs-h2">Ideation</h2>
+                <div class="cs-body"><p>I mapped user flows, sketched layouts and identified core features, then split the experience into two sections: creating budgets, and managing them over time.</p></div>
+                <figure class="cs-fig" data-reveal><img src="assets/web/cases/cloud-sketches.webp" alt="Paper sketches of budget layouts" width="1400" height="1322" loading="lazy" decoding="async"></figure>
+            </section>
+
+            <section class="cs-section wrap">
+                <h2 class="cs-h2">Iteration one</h2>
+                <div class="cs-body"><p>A dashboard showing current spend, budget creation and alert configuration. Easy-to-read graphs and preset alerts help people judge budget health at a glance.</p></div>
+                <figure class="cs-fig" data-reveal><img src="assets/web/cases/cloud-v1.webp" alt="First iteration of the budget dashboard and creation flow" width="2000" height="638" loading="lazy" decoding="async"></figure>
+            </section>
+
+            <section class="cs-section wrap">
+                <h2 class="cs-h2">Iteration two</h2>
+                <div class="cs-body"><p>Feedback led to full multi-cloud support, a clearer budget period display, a dynamic preview while creating budgets, and refined alert configuration.</p></div>
+                <figure class="cs-fig" data-reveal><div class="cs-pair"><img src="assets/web/cases/cloud-v2a.webp" alt="Budget creation with dynamic preview" width="1270" height="741" loading="lazy" decoding="async"><img src="assets/web/cases/cloud-v2b.webp" alt="Budget list with health indicators" width="1272" height="745" loading="lazy" decoding="async"></div></figure>
+                <figure class="cs-fig" data-reveal><img src="assets/web/cases/cloud-multi.webp" alt="Multi-cloud budget view with spend by provider" width="2000" height="876" loading="lazy" decoding="async"></figure>
+            </section>
+
+            <section class="cs-section wrap">
+                <h2 class="cs-h2">Impact</h2>
+                <div class="cs-body"><ul><li>Monthly recurring revenue grew 11 to 13%.</li><li>Adoption increased with both new and existing customers.</li><li>Task success reached 86%, above the industry benchmark.</li></ul><p>The lesson: technical users don't need more data, they need a trustworthy signal and control over when they're alerted.</p></div>
+            </section>
+        </article>
+
+        <div class="wrap">
+            <a class="cs-next" href="case-study-design-system.html">
+                <span class="cs-next__label">Next case study</span>
+                <span class="cs-next__title">Nexus design system</span>
+                <span class="cs-next__meta">Design systems and governance, 2024</span>
+            </a>
+        </div>
+
+        <section class="contact" id="contact">
+            <div class="wrap">
+                <h2 class="contact__title">Hiring for a product that has to get it right?</h2>
+                <div class="contact__grid">
+                    <p class="contact__pitch">Bring me your most complex platform. I'll bring 10+ years of product design, the leadership to align a room, and the skills to build the first version myself.</p>
+                    <ul class="contact__points">
+                        <li>Product design and design leadership roles</li>
+                        <li>Enterprise SaaS, marketplaces, fintech and AI products</li>
+                        <li>Remote, hybrid or relocation</li>
+                    </ul>
+                </div>
+                <div class="hero__actions contact__actions">
+                    <a href="mailto:vivek2601@hotmail.com?subject=Let%27s%20talk%20about%20a%20role" class="btn btn--solid">Start a conversation</a>
+                    <a href="https://www.linkedin.com/in/vivek-kumar-463a19244/" class="btn btn--ghost" target="_blank" rel="noopener">Connect on LinkedIn</a>
+                </div>
+            </div>
         </section>
     </main>
+
+    <footer class="footer">
+        <div class="wrap footer__inner">
+            <span>© <span id="year">2026</span> Vivek Kumar</span>
+            <span>Designed and built by Vivek, with AI as a collaborator</span>
+        </div>
+    </footer>
+
+    <script src="js/case.js"></script>
 </body>
 </html>

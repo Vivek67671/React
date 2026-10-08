@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Case Study: Nexus Design System</title>
+    <title>Nexus design system case study | Vivek Kumar</title>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZVG3WZK5H9"></script>
     <script>
@@ -13,107 +13,134 @@
 
       gtag('config', 'G-ZVG3WZK5H9');
     </script>
-    <style>
-        body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; background: #fafafa; color: #1d1d1f; margin: 0; padding: 0; line-height: 1.6; }
-        main { max-width: 800px; margin: 40px auto; background: #fff; border-radius: 24px; box-shadow: 0 4px 24px rgba(0,0,0,0.04); padding: 40px 40px 60px; }
-        h1 { font-size: 2.5rem; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 1.5rem; }
-        h2 { font-size: 1.5rem; font-weight: 600; margin-top: 3rem; margin-bottom: 1rem; letter-spacing: -0.01em; }
-        h3 { font-size: 1.1rem; font-weight: 600; margin-top: 1.5rem; margin-bottom: 0.5rem; color: #444; }
-        p { margin-bottom: 1.5rem; color: #424245; font-size: 1.05rem; }
-        ul { margin-bottom: 1.5rem; padding-left: 1.5rem; color: #424245; }
-        li { margin-bottom: 0.5rem; }
-        .meta-tag { display: inline-block; background: #f3e8ff; color: #7e22ce; padding: 4px 12px; border-radius: 99px; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 1rem; }
-        .img-placeholder { background: #f5f5f7; color: #86868b; border: 1px solid #e5e5e5; border-radius: 16px; height: 300px; display: flex; align-items: center; justify-content: center; margin: 32px 0; font-weight: 500; }
-        .quote { border-left: 4px solid #9333ea; padding-left: 20px; font-style: italic; color: #555; margin: 2rem 0; }
-        .back-to-work-btn {
-            position: fixed;
-            top: 24px;
-            left: 24px;
-            z-index: 100;
-            background: #1d1d1f;
-            color: #ffffff;
-            padding: 10px 20px;
-            border-radius: 99px;
-            font-weight: 500;
-            text-decoration: none;
-            transition: all 0.3s ease;
-            display: inline-flex;
-            align-items: center;
-            font-size: 0.9rem;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
-        }
-        .back-to-work-btn:hover {
-            background: #000000;
-            transform: translateY(-2px);
-            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
-            color: #ffffff;
-            text-decoration: none;
-        }
-        .back-to-work-btn svg {
-            width: 1.1rem;
-            height: 1.1rem;
-            margin-right: 0.5rem;
-        }
-        @media (max-width: 768px) {
-            .back-to-work-btn {
-                top: 16px;
-                left: 16px;
-                padding: 8px 16px;
-                font-size: 0.8rem;
-            }
-        }
-    </style>
+    <meta name="description" content="A token-based design system and component library that unified a fragmented product suite, made accessibility the default, and gave engineering back a large share of its time.">
+    <meta property="og:title" content="Nexus design system case study | Vivek Kumar">
+    <meta property="og:description" content="A token-based design system and component library that unified a fragmented product suite, made accessibility the default, and gave engineering back a large share of its time.">
+    <meta property="og:type" content="article">
+    <meta name="theme-color" content="#FBFBFA">
+    <link rel="icon" href="assets/brand/favicon.ico" sizes="48x48">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/brand/favicon-32.png">
+    <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png"><circle cx=%2250%22 cy=%2250%22 r=%2250%22 fill=%22black%22/></svg>">
+    <script>document.documentElement.classList.add('js');</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <main>
-        <a href="index.html#work" class="back-to-work-btn">
-            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
-            Back to Case Studies
-        </a>
-        <span class="meta-tag">Design Systems • Governance</span>
-        <h1>Nexus: Unifying the Enterprise Experience</h1>
-        <section>
-            <h2>The Problem: Design Debt</h2>
-            <p>Our product suite had grown organically over 5 years, resulting in a fragmented user experience. We had 14 different shades of blue, 6 different date pickers, and inconsistent button behaviors. Developers were spending 40% of their time reinventing UI components.</p>
-            <p><strong>My Role:</strong> Lead Systems Designer</p>
-            <div class="img-placeholder">[Visual Audit: Inconsistencies Before Nexus]</div>
-        </section>
+    <a class="skip" href="#main">Skip to content</a>
 
-        <section>
-            <h2>Thinking in Tokens</h2>
-            <p>I didn't just want to build a sticker sheet; I wanted to build a language. I started by defining the <strong>Design Tokens</strong> (the sub-atomic particles of the system).</p>
-            <ul>
-                <li><strong>Primitive Tokens:</strong> `blue-500`, `gray-100` (The raw values).</li>
-                <li><strong>Semantic Tokens:</strong> `color-action-primary`, `bg-surface-subtle` (The intent).</li>
-            </ul>
-            <p>This semantic layer was crucial. It allowed us to implement Dark Mode across 5 products in just two weeks by simply swapping the token mapping, rather than rewriting CSS.</p>
-        </section>
+    <header class="nav" id="nav">
+        <div class="nav__inner">
+            <a href="index.html" class="nav__brand"><img class="nav__logo" src="assets/brand/logo-128.png" alt="" width="28" height="28"><span>Vivek Kumar</span></a>
+            <nav class="nav__links" aria-label="Primary">
+                <a href="index.html#expertise">Expertise</a>
+                <a href="index.html#work" class="is-active">Work</a>
+                <a href="index.html#built">Built</a>
+                <a href="index.html#story">Story</a>
+                <a href="index.html#impact">Impact</a>
+                <a href="index.html#about">About</a>
+            </nav>
+            <a href="#contact" class="nav__cta">Get in touch</a>
+            <button class="nav__menu" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+                <span></span><span></span>
+            </button>
+        </div>
+        <div class="menu" id="menu" hidden>
+            <a href="index.html#expertise">Expertise</a>
+            <a href="index.html#work">Work</a>
+            <a href="index.html#build">Build</a>
+            <a href="index.html#built">Built</a>
+            <a href="index.html#story">Story</a>
+            <a href="index.html#products">Products</a>
+            <a href="index.html#impact">Impact</a>
+            <a href="index.html#about">About</a>
+            <a href="#contact">Get in touch</a>
+        </div>
+    </header>
 
-        <section>
-            <h2>Component Architecture & Accessibility</h2>
-            <p>I built a library of 40+ components in Figma using Auto-Layout and Variants. But the real value was in the code.</p>
-            <h3>Baked-in Accessibility</h3>
-            <p>I worked closely with engineering to ensure every component was accessible by default. For example, our `Input` component automatically associates the label with the input field using `for` and `id`, and handles error states with `aria-invalid` and `aria-describedby`.</p>
-            <div class="img-placeholder">[Figma Component Specs & A11y Annotations]</div>
-        </section>
+    <main id="main">
+        <article>
+            <header class="cs-hero wrap">
+                <a href="index.html#case-studies" class="cs-back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>All case studies</a>
+                <p class="hero__intro">Design systems and governance, 2024</p>
+                <h1 class="cs-title">Nexus: one language for five enterprise products</h1>
+                <p class="lead cs-lead">A token-based design system and component library that unified a fragmented product suite, made accessibility the default, and gave engineering back a large share of its time.</p>
+                <dl class="cs-facts"><div><dt>Role</dt><dd>Lead systems designer</dd></div><div><dt>Products</dt><dd>Five enterprise products</dd></div><div><dt>Year</dt><dd>2024</dd></div><div><dt>Scope</dt><dd>Tokens, components, accessibility, governance</dd></div></dl>
+            </header>
 
-        <section>
-            <h2>Governance: The Human Side</h2>
-            <p>A design system fails if no one uses it. I established a <strong>Federated Contribution Model</strong>:</p>
-            <ul>
-                <li><strong>Office Hours:</strong> Weekly sessions where designers could propose new patterns.</li>
-                <li><strong>Decision Logs:</strong> Documenting <em>why</em> we chose a specific interaction pattern to prevent circular debates.</li>
-            </ul>
-        </section>
+            <figure class="case__media cs-cover" data-reveal>
+                <img src="assets/web/design-system.webp" alt="Design system components and navigation patterns" width="1600" height="2013" decoding="async" fetchpriority="high">
+            </figure>
 
-        <section>
-            <h2>Results</h2>
-            <ul>
-                <li><strong>Velocity:</strong> Frontend development time reduced by 35%.</li>
-                <li><strong>Adoption:</strong> 100% adoption across all new feature work within 6 months.</li>
-                <li><strong>Quality:</strong> Accessibility defects dropped by 80% in QA testing.</li>
-            </ul>
+            <section class="cs-results wrap" aria-label="Results">
+                <ul class="metrics"><li><span class="metric">35%</span><span class="metric__label">Faster front-end development</span></li><li><span class="metric">100%</span><span class="metric__label">Adoption in new feature work within six months</span></li><li><span class="metric">−80%</span><span class="metric__label">Accessibility defects in QA</span></li></ul>
+            </section>
+
+            <section class="cs-section wrap">
+                <h2 class="cs-h2">The problem: design debt</h2>
+                <div class="cs-body"><p>The suite had grown organically for five years. There were 14 shades of blue, six different date pickers and inconsistent button behavior. Developers spent around 40% of their time rebuilding UI that already existed somewhere else.</p></div>
+                <figure class="cs-fig" data-reveal><img src="assets/web/cases/ds-1.webp" alt="Audit of screens across the product suite" width="1200" height="1950" loading="lazy" decoding="async"></figure>
+            </section>
+
+            <section class="cs-section wrap">
+                <h2 class="cs-h2">Thinking in tokens</h2>
+                <div class="cs-body"><p>The aim was a language, not a sticker sheet. It started with design tokens:</p><ul><li><strong>Primitive tokens</strong> hold raw values, like <code>blue-500</code> or <code>gray-100</code>.</li><li><strong>Semantic tokens</strong> hold intent, like <code>color-action-primary</code> or <code>bg-surface-subtle</code>.</li></ul><p>That semantic layer paid off quickly: dark mode shipped across five products in two weeks by remapping tokens instead of rewriting CSS.</p></div>
+                <figure class="cs-fig" data-reveal><img src="assets/web/cases/ds-2.webp" alt="Color and typography foundations" width="1200" height="1100" loading="lazy" decoding="async"></figure>
+            </section>
+
+            <section class="cs-section wrap">
+                <h2 class="cs-h2">Components and accessibility</h2>
+                <div class="cs-body"><p>I built 40+ components in Figma with auto layout and variants, but the real value was in code. Working closely with engineering, every component was accessible by default.</p><p>For example, the <code>Input</code> component associates its label automatically, and handles errors with <code>aria-invalid</code> and <code>aria-describedby</code>, so teams get it right without thinking about it.</p></div>
+                <figure class="cs-fig" data-reveal><img src="assets/web/cases/ds-3.webp" alt="Component specs for buttons, inputs and states" width="1200" height="1100" loading="lazy" decoding="async"></figure>
+            </section>
+
+            <section class="cs-section wrap">
+                <h2 class="cs-h2">Governance</h2>
+                <div class="cs-body"><p>A design system fails if nobody uses it. A federated contribution model kept it alive:</p><ul><li><strong>Office hours</strong> each week, where designers could propose new patterns.</li><li><strong>Decision logs</strong> recording why a pattern was chosen, to stop circular debates.</li></ul></div>
+            </section>
+
+            <section class="cs-section wrap">
+                <h2 class="cs-h2">Results</h2>
+                <div class="cs-body"><ul><li><strong>Velocity:</strong> front-end development time fell 35%.</li><li><strong>Adoption:</strong> 100% of new feature work used Nexus within six months.</li><li><strong>Quality:</strong> accessibility defects in QA dropped 80%.</li></ul></div>
+                <figure class="cs-fig" data-reveal><img src="assets/web/cases/ds-5.webp" alt="Product screens built with the design system" width="2000" height="1577" loading="lazy" decoding="async"></figure>
+            </section>
+        </article>
+
+        <div class="wrap">
+            <a class="cs-next" href="case-study-saas-tool.html">
+                <span class="cs-next__label">Next case study</span>
+                <span class="cs-next__title">TaskFlow</span>
+                <span class="cs-next__meta">B2B SaaS, 2023</span>
+            </a>
+        </div>
+
+        <section class="contact" id="contact">
+            <div class="wrap">
+                <h2 class="contact__title">Hiring for a product that has to get it right?</h2>
+                <div class="contact__grid">
+                    <p class="contact__pitch">Bring me your most complex platform. I'll bring 10+ years of product design, the leadership to align a room, and the skills to build the first version myself.</p>
+                    <ul class="contact__points">
+                        <li>Product design and design leadership roles</li>
+                        <li>Enterprise SaaS, marketplaces, fintech and AI products</li>
+                        <li>Remote, hybrid or relocation</li>
+                    </ul>
+                </div>
+                <div class="hero__actions contact__actions">
+                    <a href="mailto:vivek2601@hotmail.com?subject=Let%27s%20talk%20about%20a%20role" class="btn btn--solid">Start a conversation</a>
+                    <a href="https://www.linkedin.com/in/vivek-kumar-463a19244/" class="btn btn--ghost" target="_blank" rel="noopener">Connect on LinkedIn</a>
+                </div>
+            </div>
         </section>
     </main>
+
+    <footer class="footer">
+        <div class="wrap footer__inner">
+            <span>© <span id="year">2026</span> Vivek Kumar</span>
+            <span>Designed and built by Vivek, with AI as a collaborator</span>
+        </div>
+    </footer>
+
+    <script src="js/case.js"></script>
 </body>
 </html>
