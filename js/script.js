@@ -93,9 +93,9 @@
             cover: 'assets/web/thumb-tinker.webp',
             images: [
                 'assets/Gallery/Tinker1.webp',
-                'assets/Gallery/V2.png',
-                'assets/Gallery/PrecisionPlanners.png',
-                'assets/Gallery/Desktop (1).png'
+                'assets/Gallery/V2.webp',
+                'assets/Gallery/PrecisionPlanners.webp',
+                'assets/Gallery/Desktop (1).webp'
             ]
         },
         {
@@ -105,7 +105,7 @@
             cover: 'assets/web/thumb-design-system.webp',
             images: [
                 ...range('assets/Gallery/Design Systems', 6),
-                'assets/Gallery/Design Systems/Group 11-min.png',
+                'assets/Gallery/Design Systems/Group 11-min.webp',
                 'assets/Gallery/Design Systems/Group 427320669.webp'
             ]
         }

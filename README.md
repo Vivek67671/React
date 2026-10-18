@@ -10,6 +10,8 @@ case-study-*.html       One page per case study (case-study-fintech.html is a re
 css/style.css           All styles
 js/script.js            Home page behaviour
 js/case.js              Case-study page behaviour
+js/analytics.js         Custom Google Analytics events (all pages)
+404.html, robots.txt, sitemap.xml
 assets/
   brand/                Logo, favicons, apple-touch-icon
   web/                  Optimised images used by the site (webp)

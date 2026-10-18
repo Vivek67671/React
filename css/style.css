@@ -302,6 +302,21 @@ button { font: inherit; color: inherit; }
 .rotator__word.is-on { opacity: 1; transform: none; }
 .rotator__word.is-out { opacity: 0; transform: translateY(-0.6em); }
 
+/* Each rotating word gets its own gradient */
+.rotator__word {
+    background: var(--g);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    padding-bottom: .08em;
+}
+.rotator__word:nth-child(1) { --g: linear-gradient(100deg, #2F4FE0, #14B8E6); }
+.rotator__word:nth-child(2) { --g: linear-gradient(100deg, #0EA5A4, #4ADE80); }
+.rotator__word:nth-child(3) { --g: linear-gradient(100deg, #F43F5E, #FB923C); }
+.rotator__word:nth-child(4) { --g: linear-gradient(100deg, #7C3AED, #EC4899); }
+.rotator__word:nth-child(5) { --g: linear-gradient(100deg, #F59E0B, #EF4444); }
+
 /* Page-load sequence — the one orchestrated entrance */
 .js .hero__intro, .js .hero__title, .js .hero__foot {
     opacity: 0;

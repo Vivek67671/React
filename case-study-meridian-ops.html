@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-VxCSxdwi5kDKVv5gvMOb6F7LquLvTAYJZCXB0KAaPho=' 'sha256-/x7W7R75k8Roq0WaVRQX9blP4OufE5xbAdzklGxsgpw=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; media-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; object-src 'none'; base-uri 'self'; form-action 'none'">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>Meridian Ops: multi-tenant operations analytics | Vivek Kumar</title>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-PJY20T6RQT"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-PJY20T6RQT');
+    </script>
+    <meta name="description" content="Power users of an enterprise project tool were drowning in data. The redesign answered one question first: what do I need to do today?">
+    <meta property="og:title" content="TaskFlow case study | Vivek Kumar">
+    <meta property="og:description" content="A case study: an operations analytics platform where every customer sees a different product.">
+    <meta property="og:type" content="article">
+    <meta name="theme-color" content="#FBFBFA">
+    <link rel="icon" href="assets/brand/favicon.ico" sizes="48x48">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/brand/favicon-32.png">
+    <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+    <script>document.documentElement.classList.add('js');</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="nav" id="nav">
+        <div class="nav__inner">
+            <a href="index.html" class="nav__brand"><img class="nav__logo" src="assets/brand/logo-128.png" alt="" width="28" height="28"><span>Vivek Kumar</span></a>
+            <nav class="nav__links" aria-label="Primary">
+                <a href="index.html#expertise">Expertise</a>
+                <a href="index.html#work">Work</a>
+                <a href="index.html#built">Built</a>
+                <a href="index.html#story">Story</a>
+                <a href="index.html#impact">Impact</a>
+                <a href="index.html#about">About</a>
+            </nav>
+            <a href="https://www.linkedin.com/in/vivekk-kumar-463a19244/" class="nav__cta" target="_blank" rel="noopener">Get in touch</a>
+            <button class="nav__menu" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+                <span></span><span></span>
+            </button>
+        </div>
+        <div class="menu" id="menu" hidden>
+            <a href="index.html#expertise">Expertise</a>
+            <a href="index.html#work">Work</a>
+            <a href="index.html#build">Build</a>
+            <a href="index.html#built">Built</a>
+            <a href="index.html#story">Story</a>
+            <a href="index.html#products">Products</a>
+            <a href="index.html#impact">Impact</a>
+            <a href="index.html#about">About</a>
+            <a href="https://www.linkedin.com/in/vivekk-kumar-463a19244/" target="_blank" rel="noopener">Get in touch</a>
+        </div>
+    </header>
+
+    <main id="main">
+        <article>
+            <header class="cs-hero wrap">
+                <a href="index.html#work" class="cs-back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>All work</a>
+                <p class="hero__intro">Enterprise SaaS</p>
+                <h1 class="cs-title">Meridian Ops: one analytics platform, a different product for every tenant</h1>
+                <p class="lead cs-lead">A multi-tenant operations analytics platform for logistics companies. The hard part was not charts. It was letting each customer, role and region see exactly the data that is theirs.</p>
+                <dl class="cs-facts"><div><dt>Role</dt><dd>Lead product designer</dd></div><div><dt>Users</dt><dd>Operations managers, analysts, tenant admins</dd></div><div><dt>Platform</dt><dd>Web app, embedded dashboards</dd></div><div><dt>Scope</dt><dd>Research, IA, data viz, permissions model, design system</dd></div></dl>
+            </header>
+
+            <figure class="case__media cs-cover" data-reveal>
+                <img src="assets/web/cases/meridian-overview.webp" alt="Meridian Ops operations overview with KPI cards, on-time delivery trend and lanes slipping this week" width="2000" height="1000" decoding="async" fetchpriority="high">
+            </figure>
+
+            <section class="cs-section wrap">
+                <h2 class="cs-h2">The challenge</h2>
+                <div class="cs-body"><p>Operations teams were stitching together spreadsheets, vendor portals and a legacy BI tool to answer simple questions such as "which lanes are slipping this week and why?" The platform had to serve many companies at once, each with its own data sources, vocabulary and permissions, without becoming a pile of custom builds.</p></div>
+            </section>
+
+            <section class="cs-section wrap">
+                <h2 class="cs-h2">Who it is for</h2>
+                <div class="cs-body"><p>Three groups with different jobs shaped every decision.</p><ul><li><strong>Operations managers:</strong> need a live picture of the day and a clear next action</li><li><strong>Analysts:</strong> need to ask new questions without writing SQL for every one</li><li><strong>Tenant admins:</strong> need to connect data, define roles and trust what is shown</li></ul></div>
+            </section>
+
+            <section class="cs-section wrap">
+                <h2 class="cs-h2">Information architecture</h2>
+                <div class="cs-body"><p>The model separates what people look at from where it comes from. Metrics are defined once, in a shared catalogue, and every dashboard, alert and export reads from it.</p><ul><li><strong>Workspaces:</strong> one per tenant, with regions and teams nested inside</li><li><strong>Metric catalogue:</strong> one definition per metric, versioned, with an owner</li><li><strong>Dashboards:</strong> composed from catalogue metrics, never from raw tables</li><li><strong>Views:</strong> saved filters that respect each person's permissions</li></ul></div>
+            </section>
+
+            <section class="cs-section wrap">
+                <h2 class="cs-h2">Role based dashboards</h2>
+                <div class="cs-body"><p>Instead of one dashboard with everything, the home screen adapts to the role. A manager lands on exceptions and trends, an analyst lands on the query workspace, an admin lands on connector health. Every number links to its definition so people can check what it means before they act on it.</p></div>
+            </section>
+
+            <section class="cs-section wrap">
+                <h2 class="cs-h2">The query builder</h2>
+                <div class="cs-body"><p>Analysts build questions by choosing a metric, a breakdown and a time range, with the generated query visible beside it. Experts can drop into SQL and non-experts never need to. Results can be pinned straight to a dashboard.</p></div>
+                <figure class="cs-fig" data-reveal><img src="assets/web/cases/meridian-query.webp" alt="Query workspace with metric, breakdown and time range pickers, the generated query and a result chart" width="2000" height="1000" loading="lazy" decoding="async"></figure>
+            </section>
+
+            <section class="cs-section wrap">
+                <h2 class="cs-h2">Permissions that make sense</h2>
+                <div class="cs-body"><p>Row-level access is the riskiest part of a multi-tenant product, so it needed to be visible. Admins see a "view as" preview before saving a rule, and every dashboard shows a small badge when the data has been filtered for the viewer.</p></div>
+                <figure class="cs-fig" data-reveal><img src="assets/web/cases/meridian-permissions.webp" alt="Row-level rule editor with a view-as preview showing what a regional manager can see" width="2000" height="1000" loading="lazy" decoding="async"></figure>
+            </section>
+
+            <section class="cs-section wrap">
+                <h2 class="cs-h2">Alerting</h2>
+                <div class="cs-body"><p>Alerts are written as sentences, such as "when on-time delivery for the north region falls below target for two days", with a preview of how often it would have fired in the last month, so teams tune noise before it reaches anyone.</p></div>
+            </section>
+
+            <section class="cs-section wrap">
+                <h2 class="cs-h2">Design system</h2>
+                <div class="cs-body"><p>The product needed dense tables, many chart types and a theme per tenant. Tokens separate brand colours from semantic ones, and chart palettes are tested for colour-blind safety in light and dark.</p></div>
+            </section>
+        </article>
+
+        <div class="wrap">
+            <a class="cs-next" href="case-study-lumen.html">
+                <span class="cs-next__label">Next case study</span>
+                <span class="cs-next__title">Lumen: data governance and observability console</span>
+                <span class="cs-next__meta">Enterprise data platform</span>
+            </a>
+        </div>
+
+        <section class="contact" id="contact">
+            <div class="wrap">
+                <h2 class="contact__title">Hiring for a product that has to get it right?</h2>
+                <div class="contact__grid">
+                    <p class="contact__pitch">Bring me your most complex platform. I'll bring 10+ years of product design, the leadership to align a room, and the skills to build the first version myself.</p>
+                    <ul class="contact__points">
+                        <li>Product design and design leadership roles</li>
+                        <li>Enterprise SaaS, marketplaces, fintech and AI products</li>
+                        <li>Remote, hybrid or relocation</li>
+                    </ul>
+                </div>
+                <div class="hero__actions contact__actions">
+                    <a href="mailto:vivek2601@hotmail.com?subject=Let%27s%20talk%20about%20a%20role" class="btn btn--solid">Start a conversation</a>
+                    <a href="https://www.linkedin.com/in/vivekk-kumar-463a19244/" class="btn btn--ghost" target="_blank" rel="noopener">Connect on LinkedIn</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="wrap footer__inner">
+            <span>© <span id="year">2026</span> Vivek Kumar</span>
+            <span>Designed and built by Vivek, with AI as a collaborator</span>
+        </div>
+    </footer>
+
+    <script src="js/analytics.js"></script>
+    <script src="js/case.js"></script>
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-VxCSxdwi5kDKVv5gvMOb6F7LquLvTAYJZCXB0KAaPho=' 'sha256-/x7W7R75k8Roq0WaVRQX9blP4OufE5xbAdzklGxsgpw=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; media-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; object-src 'none'; base-uri 'self'; form-action 'none'">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>Lumen: data governance and observability console | Vivek Kumar</title>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-PJY20T6RQT"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-PJY20T6RQT');
+    </script>
+    <meta name="description" content="Power users of an enterprise project tool were drowning in data. The redesign answered one question first: what do I need to do today?">
+    <meta property="og:title" content="TaskFlow case study | Vivek Kumar">
+    <meta property="og:description" content="A case study: a console that helps data teams trust, trace and control the data their company runs on.">
+    <meta property="og:type" content="article">
+    <meta name="theme-color" content="#FBFBFA">
+    <link rel="icon" href="assets/brand/favicon.ico" sizes="48x48">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/brand/favicon-32.png">
+    <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+    <script>document.documentElement.classList.add('js');</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="nav" id="nav">
+        <div class="nav__inner">
+            <a href="index.html" class="nav__brand"><img class="nav__logo" src="assets/brand/logo-128.png" alt="" width="28" height="28"><span>Vivek Kumar</span></a>
+            <nav class="nav__links" aria-label="Primary">
+                <a href="index.html#expertise">Expertise</a>
+                <a href="index.html#work">Work</a>
+                <a href="index.html#built">Built</a>
+                <a href="index.html#story">Story</a>
+                <a href="index.html#impact">Impact</a>
+                <a href="index.html#about">About</a>
+            </nav>
+            <a href="https://www.linkedin.com/in/vivekk-kumar-463a19244/" class="nav__cta" target="_blank" rel="noopener">Get in touch</a>
+            <button class="nav__menu" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+                <span></span><span></span>
+            </button>
+        </div>
+        <div class="menu" id="menu" hidden>
+            <a href="index.html#expertise">Expertise</a>
+            <a href="index.html#work">Work</a>
+            <a href="index.html#build">Build</a>
+            <a href="index.html#built">Built</a>
+            <a href="index.html#story">Story</a>
+            <a href="index.html#products">Products</a>
+            <a href="index.html#impact">Impact</a>
+            <a href="index.html#about">About</a>
+            <a href="https://www.linkedin.com/in/vivekk-kumar-463a19244/" target="_blank" rel="noopener">Get in touch</a>
+        </div>
+    </header>
+
+    <main id="main">
+        <article>
+            <header class="cs-hero wrap">
+                <a href="index.html#work" class="cs-back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>All work</a>
+                <p class="hero__intro">Data platform</p>
+                <h1 class="cs-title">Lumen: making company data trustworthy, traceable and governed</h1>
+                <p class="lead cs-lead">A governance and observability console for data teams. It brings lineage, quality, access and incidents into one place, so people can answer "can I trust this number?" in seconds.</p>
+                <dl class="cs-facts"><div><dt>Role</dt><dd>Lead product designer</dd></div><div><dt>Users</dt><dd>Data engineers, stewards, compliance, analysts</dd></div><div><dt>Platform</dt><dd>Web console</dd></div><div><dt>Scope</dt><dd>Research, IA, graph visualisation, workflows, design system</dd></div></dl>
+            </header>
+
+            <figure class="case__media cs-cover" data-reveal>
+                <img src="assets/web/cases/lumen-lineage.webp" alt="Lumen lineage graph for orders_daily with upstream sources, a freshness warning and downstream consumers" width="2000" height="1000" decoding="async" fetchpriority="high">
+            </figure>
+
+            <section class="cs-section wrap">
+                <h2 class="cs-h2">The challenge</h2>
+                <div class="cs-body"><p>When a dashboard number looks wrong, finding out why can take days. Ownership lives in people's heads, quality checks sit in separate tools, and access requests move through email. The console had to make the data estate understandable without hiding how complex it really is.</p></div>
+            </section>
+
+            <section class="cs-section wrap">
+                <h2 class="cs-h2">Who it is for</h2>
+                <div class="cs-body"><p>Governance fails when it is designed for only one audience.</p><ul><li><strong>Data engineers:</strong> need fast root cause when a pipeline breaks</li><li><strong>Data stewards:</strong> own definitions, quality rules and classifications</li><li><strong>Compliance:</strong> need an audit trail they can hand to a reviewer</li><li><strong>Analysts:</strong> just want to know what they can use and who to ask</li></ul></div>
+            </section>
+
+            <section class="cs-section wrap">
+                <h2 class="cs-h2">Lineage you can read</h2>
+                <div class="cs-body"><p>Lineage graphs get unreadable fast. The console starts from one asset and shows only its direct neighbours, then lets people expand upstream or downstream a step at a time. Column-level paths are drawn only when a column is selected. A side panel shows owner, freshness and quality for whatever is in focus.</p></div>
+            </section>
+
+            <section class="cs-section wrap">
+                <h2 class="cs-h2">Quality scores people trust</h2>
+                <div class="cs-body"><p>A single score hides too much, so each asset shows a small breakdown: freshness, completeness, validity and volume. Each part links to the rule behind it and its recent history. Failing checks open an incident with the affected downstream assets already listed.</p></div>
+                <figure class="cs-fig" data-reveal><img src="assets/web/cases/lumen-quality.webp" alt="Quality screen with an overall score, six weighted checks and a score trend" width="2000" height="1000" loading="lazy" decoding="async"></figure>
+            </section>
+
+            <section class="cs-section wrap">
+                <h2 class="cs-h2">Incidents</h2>
+                <div class="cs-body"><p>An incident view gathers the failing check, the changed upstream asset, who owns what, and a timeline of actions. Owners are paged, statuses are explicit and every step is recorded, so the postmortem is half written by the time the incident closes.</p></div>
+                <figure class="cs-fig" data-reveal><img src="assets/web/cases/lumen-incident.webp" alt="Incident timeline with failed check, traced upstream change, paged owners and impact" width="2000" height="1000" loading="lazy" decoding="async"></figure>
+            </section>
+
+            <section class="cs-section wrap">
+                <h2 class="cs-h2">Access requests and audit</h2>
+                <div class="cs-body"><p>Requesting access is a short form that shows the data classification, the policy that applies and the likely approver. Approvals can be time-limited. Every decision lands in an audit log that can be filtered by asset, person and period, and exported for a review.</p></div>
+            </section>
+
+            <section class="cs-section wrap">
+                <h2 class="cs-h2">Classification and policy</h2>
+                <div class="cs-body"><p>Stewards tag columns such as personal data, financial or internal. Policies attach to tags rather than tables, so a new column inherits the right rules automatically. A coverage view shows what is still untagged, so gaps are visible.</p></div>
+            </section>
+
+            <section class="cs-section wrap">
+                <h2 class="cs-h2">Design system</h2>
+                <div class="cs-body"><p>The console is dense by nature. Tokens cover status colours that stay legible for colour-blind users, a graph component with keyboard navigation, and table patterns for very large lists with saved views.</p></div>
+            </section>
+        </article>
+
+        <div class="wrap">
+            <a class="cs-next" href="case-study-meridian-ops.html">
+                <span class="cs-next__label">Next case study</span>
+                <span class="cs-next__title">Meridian Ops: multi-tenant operations analytics</span>
+                <span class="cs-next__meta">Enterprise SaaS</span>
+            </a>
+        </div>
+
+        <section class="contact" id="contact">
+            <div class="wrap">
+                <h2 class="contact__title">Hiring for a product that has to get it right?</h2>
+                <div class="contact__grid">
+                    <p class="contact__pitch">Bring me your most complex platform. I'll bring 10+ years of product design, the leadership to align a room, and the skills to build the first version myself.</p>
+                    <ul class="contact__points">
+                        <li>Product design and design leadership roles</li>
+                        <li>Enterprise SaaS, marketplaces, fintech and AI products</li>
+                        <li>Remote, hybrid or relocation</li>
+                    </ul>
+                </div>
+                <div class="hero__actions contact__actions">
+                    <a href="mailto:vivek2601@hotmail.com?subject=Let%27s%20talk%20about%20a%20role" class="btn btn--solid">Start a conversation</a>
+                    <a href="https://www.linkedin.com/in/vivekk-kumar-463a19244/" class="btn btn--ghost" target="_blank" rel="noopener">Connect on LinkedIn</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="wrap footer__inner">
+            <span>© <span id="year">2026</span> Vivek Kumar</span>
+            <span>Designed and built by Vivek, with AI as a collaborator</span>
+        </div>
+    </footer>
+
+    <script src="js/analytics.js"></script>
+    <script src="js/case.js"></script>
+</body>
+</html>
