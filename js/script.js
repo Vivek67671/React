@@ -7,7 +7,7 @@
 
     /* ---------- Hero: rotating word ---------- */
     const rotWords = $$('.rotator__word');
-    if (rotWords.length > 1 && !reduceMotion) {
+    if (rotWords.length > 1) {
         let rot = 0;
         setInterval(() => {
             if (document.hidden) return;

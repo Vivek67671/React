@@ -1031,6 +1031,8 @@ button { font: inherit; color: inherit; }
     .js .skillset > [data-reveal] .skillset__icon svg * { stroke-dasharray: none; }
     .js .cert__seal svg * { stroke-dasharray: none; }
     .cert--feature::before { animation: none; }
+    /* Keep the word rotation (a plain fade, no movement) so phones with Reduce Motion on still see it */
+    .rotator__word { transform: none !important; transition: opacity .5s ease !important; }
 }
 
 /* ---------- Design and build ---------- */
