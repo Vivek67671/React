@@ -17,7 +17,6 @@ assets/
   web/                  Optimised images used by the site (webp)
   Gallery/, Case_Studies/   Image sets referenced by pages
   Showreel 2024.webm    Showreel video
-  archive/              Unreferenced originals and old files, safe to delete
 ```
 
 ## Run locally
