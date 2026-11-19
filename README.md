@@ -11,6 +11,8 @@ css/style.css           All styles
 js/script.js            Home page behaviour
 js/case.js              Case-study page behaviour
 js/analytics.js         Custom Google Analytics events (all pages)
+js/consent.js           Cookie banner, GA Consent Mode, loads Microsoft Clarity after opt-in (must load before the Google tag)
+privacy.html            Privacy and cookie information
 404.html, robots.txt, sitemap.xml
 assets/
   brand/                Logo, favicons, apple-touch-icon

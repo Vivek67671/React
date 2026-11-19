@@ -1418,3 +1418,31 @@ button { font: inherit; color: inherit; }
 .fm__n--dash { border-style: dashed; border-color: var(--ink-3); color: var(--ink-2); }
 .fm__a { align-self: center; color: var(--ink-3); font-size: .875rem; }
 .cs-process li a, .cs-process li a * { text-decoration: none; }
+
+/* ---------- Cookie consent ---------- */
+.consent {
+    position: fixed;
+    left: var(--gutter);
+    bottom: var(--gutter);
+    z-index: 300;
+    max-width: 440px;
+    padding: 20px;
+    background: var(--surface);
+    color: var(--ink);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    box-shadow: 0 24px 48px -24px rgba(23, 25, 28, .35);
+}
+.consent__text { font-size: .9375rem; line-height: 1.55; }
+.consent__text a { text-decoration: underline; text-underline-offset: 3px; }
+.consent__actions { display: flex; gap: 10px; margin-top: 16px; }
+.consent__actions .btn { padding: 10px 20px; font-size: .9375rem; }
+@media (max-width: 560px) {
+    .consent { right: var(--gutter); max-width: none; }
+}
+.footer__links { display: inline-flex; gap: 16px; }
+.footer__links a, .footer__link {
+    color: inherit; background: none; border: 0; padding: 0;
+    font: inherit; cursor: pointer; text-decoration: underline; text-underline-offset: 3px;
+}
+.footer__links a:hover, .footer__link:hover { color: #fff; }
