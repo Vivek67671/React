@@ -28,86 +28,56 @@
             info: 'Mobile app for parents and learners',
             role: 'Lead UI/UX designer',
             cover: 'assets/web/thumb-sapience-app.webp',
-            images: [
-                'assets/Case_Studies/Sapience Case/21 (1).webp',
-                'assets/Case_Studies/Sapience Case/21 (2).webp',
-                'assets/Case_Studies/Sapience Case/98798798798 (3).webp',
-                'assets/Case_Studies/Sapience Case/98798798798 (5).webp',
-                'assets/Case_Studies/Sapience Case/Screenshot 2026-01-27 151116.webp',
-                'assets/Case_Studies/Sapience Case/Screenshot 2026-01-27 151829.webp'
-            ]
+            images: range('assets/web/gallery/sapience', 6)
         },
         {
             title: 'FinTrack',
             info: 'Personal finance dashboard, desktop and responsive',
             role: 'Product designer, UX and UI',
             cover: 'assets/web/thumb-fintrack.webp',
-            images: [
-                'assets/Gallery/Fintrack/Dashboard V2 - Overview.webp',
-                'assets/Gallery/Fintrack/Dashboard V3 - Overview.webp',
-                'assets/Gallery/Fintrack/Dashboard V4 - Overview.webp',
-                'assets/Gallery/Fintrack/Dashboard V1 - Statistics.webp',
-                'assets/Gallery/Fintrack/Dashboard V1 - Transaction.webp',
-                'assets/Gallery/Fintrack/Dashboard V1 - Transaction - Details Transaction.webp',
-                'assets/Gallery/Fintrack/Dashboard V1 - Transfer.webp',
-                'assets/Gallery/Fintrack/Wallets.webp',
-                'assets/Gallery/Fintrack/Wallets - Add new Card.webp',
-                'assets/Gallery/Fintrack/Settings - Security.webp',
-                'assets/Gallery/Fintrack/Dashboard V2 Responsive - Overview.webp',
-                'assets/Gallery/Fintrack/Wallet Responsive.webp'
-            ]
+            images: range('assets/web/gallery/fintrack', 12)
         },
         {
             title: 'Lear-N',
             info: 'Course platform for instructors and students',
             role: 'Product designer, UX and UI',
             cover: 'assets/web/thumb-learn.webp',
-            images: range('assets/Gallery/Edtech', 5)
+            images: range('assets/web/gallery/learn', 5)
         },
         {
             title: 'Circle',
             info: 'Sales and fund analytics for enterprise teams',
             role: 'Product designer, UX and UI',
             cover: 'assets/web/thumb-circle.webp',
-            images: ['Overview', 'Performance', 'Administration', 'Candidates', 'Company', 'Funds Listing', 'Messages', 'Product List']
-                .map(n => `assets/Gallery/Sales NAlytics/Circle_${n}.webp`)
+            images: range('assets/web/gallery/circle', 8)
         },
         {
             title: 'Control',
             info: 'Project management SaaS',
             role: 'Product designer, UX and UI',
             cover: 'assets/web/thumb-control.webp',
-            images: range('assets/Gallery/px-conversions (3)', 12)
+            images: range('assets/web/gallery/control', 12)
         },
         {
             title: 'ParkSpace',
             info: 'Parking discovery and booking app',
             role: 'Product designer, end to end',
             cover: 'assets/web/thumb-parkspace.webp',
-            images: range('assets/Gallery/px-conversions (1)', 48)
+            images: range('assets/web/gallery/parkspace', 48)
         },
         {
             title: 'Tinker',
             info: 'Website for a mental health service',
             role: 'UI designer',
             cover: 'assets/web/thumb-tinker.webp',
-            images: [
-                'assets/Gallery/Tinker1.webp',
-                'assets/Gallery/V2.webp',
-                'assets/Gallery/PrecisionPlanners.webp',
-                'assets/Gallery/Desktop (1).webp'
-            ]
+            images: range('assets/web/gallery/tinker', 4)
         },
         {
             title: 'Design library',
             info: 'Components and patterns for a fintech dashboard',
             role: 'Systems designer',
             cover: 'assets/web/thumb-design-system.webp',
-            images: [
-                ...range('assets/Gallery/Design Systems', 6),
-                'assets/Gallery/Design Systems/Group 11-min.webp',
-                'assets/Gallery/Design Systems/Group 427320669.webp'
-            ]
+            images: range('assets/web/gallery/design-library', 8)
         }
     ];
 

@@ -11,14 +11,13 @@ css/style.css           All styles
 js/script.js            Home page behaviour
 js/case.js              Case-study page behaviour
 js/analytics.js         Custom Google Analytics events (all pages)
+js/contact.js          Builds the contact email link at runtime
 js/consent.js           Cookie banner, GA Consent Mode, loads Microsoft Clarity after opt-in (must load before the Google tag)
 privacy.html            Privacy and cookie information
 404.html, robots.txt, sitemap.xml
 assets/
   brand/                Logo, favicons, apple-touch-icon
-  web/                  Optimised images used by the site (webp)
-  Gallery/, Case_Studies/   Image sets referenced by pages
-  Showreel 2024.webm    Showreel video
+  web/                  All site images: cases/, gallery/ (per-project viewer sets, 1.webp...), og/, thumbnails, showreel
 ```
 
 ## Run locally
