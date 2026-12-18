@@ -17,6 +17,7 @@ privacy.html            Privacy and cookie information
 404.html, robots.txt, sitemap.xml
 assets/
   brand/                Logo, favicons, apple-touch-icon
+  fonts/                Geist (self-hosted woff2, declared in css/style.css)
   web/                  All site images: cases/, gallery/ (per-project viewer sets, 1.webp...), og/, thumbnails, showreel
 ```
 
